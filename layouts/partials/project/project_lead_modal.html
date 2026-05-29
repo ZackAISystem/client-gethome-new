@@ -40,7 +40,7 @@
 {{ $voiceIcon := site.Data.site.home.hero.search.voice_icon | default "/img/icons/mic.svg" }}
 
 {{ $preparedText := printf "Hello, I’m interested in %s. Please contact me with details." $name }}
-{{ $placeholderText := printf "Ask Primadom AI about %s, payment plan, units, price or similar projects..." $name }}
+{{ $placeholderText := printf "Ask Invest AI about %s, payment plan, units, price or similar projects..." $name }}
 
 <div class="pd-lead-modal" id="projectLeadModal" aria-hidden="true">
   <div class="pd-lead-modal__backdrop" data-lead-close></div>
@@ -91,7 +91,7 @@
         <div class="pd-lead-ai-row">
           <div class="pd-lead-ai-row__badge">
             <i></i>
-            Primadom AI
+            Invest AI
           </div>
 
           <textarea
@@ -101,11 +101,27 @@
           >{{ $preparedText }}</textarea>
 
           <button class="pd-lead-voice" type="button" data-lead-voice aria-label="Dictate comment by voice">
-            <span class="pd-lead-voice__aura"></span>
-            <span class="pd-lead-voice__core">
+            <span class="pd-lead-voice__aura" aria-hidden="true"></span>
+
+            <span class="pd-lead-voice__core" aria-hidden="true">
               <img src="{{ $voiceIcon | relURL }}" alt="">
             </span>
           </button>
+
+          <div class="pd-lead-voice-popover" aria-live="polite">
+            <div class="pd-lead-voice-popover__inner">
+              <span class="pd-lead-voice-popover__dot"></span>
+
+              <div class="pd-lead-voice-popover__copy">
+                <span class="pd-lead-voice-popover__status">Listening…</span>
+                <span class="pd-lead-voice-popover__text">Tell Invest AI what you want</span>
+              </div>
+
+              <span class="pd-lead-voice-popover__bars" aria-hidden="true">
+                <i></i><i></i><i></i><i></i>
+              </span>
+            </div>
+          </div>
 
           <button class="pd-lead-submit" type="submit">
             Send
@@ -132,6 +148,9 @@
   const comment = modal.querySelector('[data-lead-comment]');
   const voiceBtn = modal.querySelector('[data-lead-voice]');
   const voiceStatus = modal.querySelector('[data-lead-voice-status]');
+  const aiRow = modal.querySelector('.pd-lead-ai-row');
+  const voicePopoverStatus = modal.querySelector('.pd-lead-voice-popover__status');
+  const voicePopoverText = modal.querySelector('.pd-lead-voice-popover__text');
 
   let recognition = null;
   let listening = false;
@@ -163,15 +182,28 @@
       .trim();
   }
 
-  function setVoiceState(active, text) {
+  function setVoiceState(active, statusText, helperText) {
     listening = active;
 
     if (voiceBtn) {
       voiceBtn.classList.toggle('is-active', active);
+      voiceBtn.setAttribute('aria-pressed', active ? 'true' : 'false');
     }
 
-    if (voiceStatus && text) {
-      voiceStatus.textContent = text;
+    if (aiRow) {
+      aiRow.classList.toggle('is-voice-active', active);
+    }
+
+    if (voiceStatus && helperText) {
+      voiceStatus.textContent = helperText;
+    }
+
+    if (voicePopoverStatus && statusText) {
+      voicePopoverStatus.textContent = statusText;
+    }
+
+    if (voicePopoverText && helperText) {
+      voicePopoverText.textContent = helperText;
     }
   }
 
@@ -196,7 +228,7 @@
       const data = new FormData(form);
       const payload = Object.fromEntries(data.entries());
 
-      console.log('Primadom project lead:', payload);
+      console.log('Alex project lead:', payload);
 
       const submit = form.querySelector('.pd-lead-submit');
 
@@ -228,7 +260,11 @@
         comment.focus();
       }
 
-      setVoiceState(true, 'Listening… your voice note will replace the prepared request.');
+      setVoiceState(
+        true,
+        'Listening…',
+        'Speak naturally — your note will replace the request.'
+      );
     };
 
     recognition.onresult = event => {
@@ -250,11 +286,21 @@
 
       if (liveText) {
         comment.value = liveText;
+
+        setVoiceState(
+          true,
+          'Listening…',
+          liveText
+        );
       }
     };
 
     recognition.onerror = () => {
-      setVoiceState(false, 'Voice paused. You can type your note manually.');
+      setVoiceState(
+        false,
+        'Voice paused',
+        'Voice paused. You can type your note manually.'
+      );
     };
 
     recognition.onend = () => {
@@ -262,17 +308,29 @@
         comment.value = normalizeSpaces(comment.value);
       }
 
-      setVoiceState(false, 'Voice note added. You can edit the request before sending.');
+      setVoiceState(
+        false,
+        'Voice note added',
+        'Voice note added. You can edit the request before sending.'
+      );
     };
   }
 
   if (voiceBtn) {
     voiceBtn.addEventListener('click', () => {
       if (!recognition) {
-        setVoiceState(true, 'Voice recognition is not supported in this browser.');
+        setVoiceState(
+          true,
+          'Voice mode',
+          'Voice recognition is not supported in this browser.'
+        );
 
         window.setTimeout(() => {
-          setVoiceState(false, 'You can type your note manually.');
+          setVoiceState(
+            false,
+            'Voice unavailable',
+            'You can type your note manually.'
+          );
         }, 1800);
 
         return;
@@ -285,7 +343,11 @@
           recognition.start();
         }
       } catch (e) {
-        setVoiceState(false, 'Voice is already active. Try again in a moment.');
+        setVoiceState(
+          false,
+          'Voice paused',
+          'Voice is already active. Try again in a moment.'
+        );
       }
     });
   }

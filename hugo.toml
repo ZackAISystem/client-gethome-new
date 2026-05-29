@@ -1,5 +1,5 @@
-baseURL = "https://primadom-new.pages.dev/"
-title = "Primadom AI"
+baseURL = "https://client-alex-new.pages.dev/"
+title = "Alexey Andrienko AI System"
 languageCode = "en"
 defaultContentLanguage = "en"
 defaultContentLanguageInSubdir = true
@@ -7,8 +7,12 @@ enableRobotsTXT = true
 
 [permalinks]
   projects = "/projects/:slug/"
+  areas = "/areas/:slug/"
+  developers = "/developers/:slug/"
+  pages = "/:slug/"
 
 [languages]
+
   [languages.en]
     languageName = "English"
     weight = 1
@@ -33,6 +37,14 @@ enableRobotsTXT = true
     weight = 4
     disabled = false
     contentDir = "content"
+
+[params]
+  brand = "Alexey Andrienko"
+  system_name = "Alexey Andrienko AI System"
+  assistant_name = "Invest AI"
+  role = "Senior Investment Advisor"
+  market = "UAE real estate investment"
+  location = "Dubai, UAE"
 
 [markup]
   [markup.goldmark]

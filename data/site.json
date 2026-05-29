@@ -1,41 +1,45 @@
 {
   "brand": {
-    "name": "Primadom",
-    "logo_header": "/img/header-logo.png",
-    "logo_footer": "/img/footer-logo.png"
+    "name": "Alexey Andrienko",
+    "logo_header": "",
+    "logo_footer": ""
   },
   "contacts": {
     "phone": {
-      "label": "+971 4 572 3628",
-      "href": "tel:+97145723628"
+      "label": "+971 58 858 9528",
+      "href": "tel:+971588589528"
     },
     "email": {
-      "label": "info@primadom.ae",
-      "href": "mailto:info@primadom.ae"
+      "label": "andrienko.dxb@gmail.com",
+      "href": "mailto:andrienko.dxb@gmail.com"
+    },
+    "whatsapp": {
+      "label": "WhatsApp",
+      "href": "https://wa.me/971588589528"
     }
   },
   "whatsapp": {
-    "phone": "971545151619"
+    "phone": "971588589528"
   },
   "wa_routing": {
     "ru": {
       "phones": [
-        "971545151619"
+        "971588589528"
       ]
     },
     "en": {
       "phones": [
-        "971545151619"
+        "971588589528"
       ]
     },
     "ar": {
       "phones": [
-        "971545151619"
+        "971588589528"
       ]
     },
     "hi": {
       "phones": [
-        "971545151619"
+        "971588589528"
       ]
     }
   },
@@ -58,8 +62,8 @@
       "down_payment": "Down Payment",
       "payment_plan": "Payment Plan",
       "description": "Description",
-      "home_caption": "Search across 2,000+ off-plan projects in the UAE",
-      "search_placeholder": "Find your home by your rules…",
+      "home_caption": "Invest AI search across premium UAE real estate opportunities",
+      "search_placeholder": "Ask Invest AI about UAE property investments…",
       "clear": "Clear",
       "results_search_placeholder": "Type your search…",
       "dubai": "Dubai",
@@ -67,9 +71,9 @@
       "sharjah": "Sharjah",
       "ras_al_khaimah": "Ras Al Khaimah",
       "typing_examples": [
-        "Buy an apartment near a park in Dubai",
-        "Villa on Saadiyat Island with sea view",
-        "Off-plan 1–2 bedroom under 3M AED"
+        "Show me Dubai investment properties with strong ROI",
+        "Find luxury off-plan projects for capital growth",
+        "Compare Palm Jumeirah and Downtown Dubai investments"
       ]
     },
     "ru": {
@@ -90,8 +94,8 @@
       "down_payment": "Первый взнос",
       "payment_plan": "План оплаты",
       "description": "Описание",
-      "home_caption": "Поиск по 2 000+ off-plan проектам в ОАЭ",
-      "search_placeholder": "Найдите свой дом по вашим правилам…",
+      "home_caption": "Invest AI поиск по премиальной недвижимости ОАЭ",
+      "search_placeholder": "Спросите Invest AI об инвестициях в недвижимость ОАЭ…",
       "clear": "Очистить",
       "results_search_placeholder": "Введите ваш запрос…",
       "dubai": "Дубай",
@@ -99,9 +103,9 @@
       "sharjah": "Шарджа",
       "ras_al_khaimah": "Рас-эль-Хайма",
       "typing_examples": [
-        "Купить квартиру рядом с парком в Дубае",
-        "Вилла на острове Саадият с видом на море",
-        "Off-plan 1–2 спальни до 3M AED"
+        "Покажи инвестиционные проекты в Дубае с сильным ROI",
+        "Найди премиальные off-plan объекты для роста капитала",
+        "Сравни инвестиции на Palm Jumeirah и в Downtown Dubai"
       ]
     },
     "ar": {
@@ -122,8 +126,8 @@
       "down_payment": "الدفعة الأولى",
       "payment_plan": "خطة الدفع",
       "description": "الوصف",
-      "home_caption": "ابحث ضمن أكثر من 2000 مشروع على المخطط في الإمارات",
-      "search_placeholder": "اعثر على منزلك وفق قواعدك…",
+      "home_caption": "بحث Invest AI ضمن فرص العقارات الفاخرة في الإمارات",
+      "search_placeholder": "اسأل Invest AI عن استثمارات العقارات في الإمارات…",
       "clear": "مسح",
       "results_search_placeholder": "اكتب بحثك…",
       "dubai": "دبي",
@@ -131,9 +135,9 @@
       "sharjah": "الشارقة",
       "ras_al_khaimah": "رأس الخيمة",
       "typing_examples": [
-        "شراء شقة قرب حديقة في دبي",
-        "فيلا في جزيرة السعديات بإطلالة بحرية",
-        "مشروع على المخطط 1–2 غرفة نوم حتى 3M AED"
+        "اعرض عقارات استثمارية في دبي بعائد قوي",
+        "ابحث عن مشاريع فاخرة على المخطط لنمو رأس المال",
+        "قارن استثمارات نخلة جميرا ووسط مدينة دبي"
       ]
     },
     "hi": {
@@ -154,8 +158,8 @@
       "down_payment": "डाउन पेमेंट",
       "payment_plan": "पेमेंट प्लान",
       "description": "विवरण",
-      "home_caption": "UAE में 2,000+ ऑफ-प्लान प्रोजेक्ट्स में सर्च करें",
-      "search_placeholder": "अपने नियमों के अनुसार अपना घर खोजें…",
+      "home_caption": "UAE की प्रीमियम रियल एस्टेट अवसरों में Invest AI खोज",
+      "search_placeholder": "UAE property investments के बारे में Invest AI से पूछें…",
       "clear": "क्लियर",
       "results_search_placeholder": "अपनी खोज लिखें…",
       "dubai": "दुबई",
@@ -163,74 +167,69 @@
       "sharjah": "शारजाह",
       "ras_al_khaimah": "रस अल खैमाह",
       "typing_examples": [
-        "दुबई में पार्क के पास अपार्टमेंट खरीदें",
-        "सादियात आइलैंड पर समुद्र दृश्य वाली विला",
-        "ऑफ-प्लान 1–2 बेडरूम 3M AED तक"
+        "मजबूत ROI वाली Dubai investment properties दिखाएँ",
+        "Capital growth के लिए luxury off-plan projects खोजें",
+        "Palm Jumeirah और Downtown Dubai investments की तुलना करें"
       ]
     }
   },
   "project_cta_pdf": {
     "label": "Get full project PDF",
     "messages": {
-      "en": "Hello! I’m interested in the project {project} on Primadom and would like more details and the full PDF. Project link: {url}",
-      "ru": "Здравствуйте! Меня интересует проект {project} на Primadom. Хочу получить более подробную информацию и полный PDF. Ссылка на проект: {url}",
-      "ar": "مرحبًا! أنا مهتم بمشروع {project} على Primadom وأرغب في الحصول على مزيد من التفاصيل وملف PDF الكامل. رابط المشروع: {url}",
-      "hi": "नमस्ते! मुझे Primadom पर {project} प्रोजेक्ट में रुचि है और मैं अधिक जानकारी और पूरा PDF प्राप्त करना चाहता/चाहती हूँ। प्रोजेक्ट लिंक: {url}"
+      "en": "Hello! I’m interested in the project {project} via Alex AI System and would like more details and the full PDF. Project link: {url}",
+      "ru": "Здравствуйте! Меня интересует проект {project} через Alex AI System. Хочу получить более подробную информацию и полный PDF. Ссылка на проект: {url}",
+      "ar": "مرحبًا! أنا مهتم بمشروع {project} عبر Alex AI System وأرغب في الحصول على مزيد من التفاصيل وملف PDF الكامل. رابط المشروع: {url}",
+      "hi": "नमस्ते! मुझे Alex AI System के माध्यम से {project} प्रोजेक्ट में रुचि है और मैं अधिक जानकारी और पूरा PDF प्राप्त करना चाहता/चाहती हूँ। प्रोजेक्ट लिंक: {url}"
     }
   },
   "project_cta_call": {
     "label": "Request a call",
     "messages": {
-      "en": "Hello! Please call me back regarding the project {project} on Primadom. Project link: {url}",
-      "ru": "Здравствуйте! Пожалуйста, перезвоните мне по проекту {project} на Primadom. Ссылка на проект: {url}",
-      "ar": "مرحبًا! من فضلك اتصل بي بخصوص مشروع {project} على Primadom. رابط المشروع: {url}",
-      "hi": "नमस्ते! कृपया Primadom पर {project} प्रोजेक्ट के बारे में मुझे कॉल बैक करें। प्रोजेक्ट लिंक: {url}"
+      "en": "Hello! Please call me back regarding the project {project} via Alex AI System. Project link: {url}",
+      "ru": "Здравствуйте! Пожалуйста, перезвоните мне по проекту {project} через Alex AI System. Ссылка на проект: {url}",
+      "ar": "مرحبًا! من فضلك اتصل بي بخصوص مشروع {project} عبر Alex AI System. رابط المشروع: {url}",
+      "hi": "नमस्ते! कृपया Alex AI System के माध्यम से {project} प्रोजेक्ट के बारे में मुझे कॉल बैक करें। प्रोजेक्ट लिंक: {url}"
     }
   },
   "address": {
-    "text": "Office 103, Clover Bay Tower, Marasi Dr, Business Bay, Dubai, UAE"
+    "text": "Dubai, UAE"
   },
   "socials": [
     {
       "name": "Instagram",
       "icon": "/icons/instagram.png",
-      "url": "https://www.instagram.com/primadomdubai/"
+      "url": "https://www.instagram.com/alexeyandrienko/"
     },
     {
       "name": "LinkedIn",
       "icon": "/icons/linkedin.png",
-      "url": "https://www.linkedin.com/company/primadom-realestate/"
-    },
-    {
-      "name": "Facebook",
-      "icon": "/icons/facebook.png",
-      "url": "https://www.facebook.com/people/Primadom-Real-Estate/61553803779779/?_rdr"
+      "url": "https://www.linkedin.com/in/alexey-andrienko/"
     },
     {
       "name": "Telegram",
       "icon": "/icons/telegram.png",
-      "url": "https://www.primadom.ae/"
+      "url": "https://t.me/alexeyandrienko_bot"
     },
     {
       "name": "WhatsApp",
       "icon": "/icons/whatsapp.png",
-      "url": "https://wa.me/971545151619"
+      "url": "https://wa.me/971588589528"
     }
   ],
   "footer": {
-    "title": "UAE property search, guided by real intent",
-    "subtitle": "Primadom AI helps clients move from broad interest to the right project, district, developer and advisor — faster, cleaner and with less noise.",
+    "title": "UAE property investments, guided by real advisory",
+    "subtitle": "Alex AI System helps clients move from broad interest to the right project, district, developer and investment logic — faster, cleaner and with Alexey Andrienko’s advisory focus.",
     "chips": [
       "UAE off-plan",
-      "AI matched search",
-      "Advisor routing"
+      "Invest AI",
+      "Private advisory"
     ],
-    "copyright": "© Primadom Real Estate LLC - All rights reserved"
+    "copyright": "© Alexey Andrienko — All rights reserved"
   },
   "home": {
     "hero": {
       "header": {
-        "badge": "Primadom AI System",
+        "badge": "ALEXEY ANDRIENKO",
         "nav_aria": "Main navigation",
         "nav": [
           {
@@ -239,13 +238,13 @@
             "active": true
           },
           {
-            "label": "Areas",
-            "href": "#areas",
+            "label": "Investment",
+            "href": "#intent",
             "active": false
           },
           {
             "label": "AI search",
-            "href": "#ai-search",
+            "href": "#search",
             "active": false
           },
           {
@@ -256,11 +255,78 @@
         ],
         "cta": {
           "label": "Book a call",
-          "href": "#contact"
+          "href": "#generalLeadModal"
         }
       },
-      "title": "Discover top UAE real estate matched to your goals",
-      "subtitle": "Explore top off-plan projects, districts and developers in Dubai, Abu Dhabi and across the UAE — matched by budget, lifestyle and investment logic.",
+      "name": "Alexey Andrienko",
+      "role": "Senior Investment Advisor",
+      "lead": "Real estate advisory focused on capital appreciation, strong returns and long-term value across the UAE market.",
+      "image": {
+        "src": "/img/personal/alex-hero.png",
+        "alt": "Alexey Andrienko, Senior Investment Advisor in UAE real estate"
+      },
+      "insight_card": {
+        "title": "UAE Market Insights in 2026",
+        "rotation_interval": 3600,
+        "items": [
+          {
+            "headline": "Not every property is appreciating in value",
+            "text": "Demand is increasingly concentrated around liquid assets, limited supply, and strong infrastructure."
+          },
+          {
+            "headline": "Returns matter more than marketing",
+            "text": "A strong investment is defined by numbers, the right entry point, and growth potential — not by a project presentation."
+          },
+          {
+            "headline": "The market is becoming more selective",
+            "text": "The gap between strong and weak assets is becoming increasingly visible — especially as supply continues to grow."
+          },
+          {
+            "headline": "Institutional capital is reshaping the market",
+            "text": "Major institutional players are increasing competition for high-quality assets across the UAE, particularly within the prime segment."
+          }
+        ]
+      },
+      "track_card": {
+        "eyebrow": "Personal track record",
+        "aria": "Alexey Andrienko investment advisory track record",
+        "stats": [
+          {
+            "value": "10",
+            "label": "years in real estate"
+          },
+          {
+            "value": "300+",
+            "label": "completed transactions"
+          },
+          {
+            "value": "$95M+",
+            "label": "closed sales volume"
+          },
+          {
+            "value": "$65M+",
+            "label": "assets under management"
+          }
+        ]
+      },
+      "cta_primary": {
+        "label": "Start with Alex",
+        "href": "#search"
+      },
+      "cta_secondary": {
+        "label": "Investment approach",
+        "href": "#intent"
+      },
+      "cta_tertiary": {
+        "label": "Private consultation",
+        "href": "#generalLeadModal"
+      },
+      "cta_results": {
+        "label": "Real Transactions & Client Results",
+        "href": "#cases"
+      },
+      "title": "UAE real estate investments matched to your goals",
+      "subtitle": "Explore premium off-plan projects, districts and developers in Dubai, Abu Dhabi and across the UAE — guided by investment logic, lifestyle fit and private advisory.",
       "featured": {
         "aria": "Featured project",
         "image": "/img/hero/atelis-featured.jpg",
@@ -296,45 +362,143 @@
         }
       ],
       "search": {
-        "aria": "Primadom AI property search",
+        "aria": "Invest AI property investment search",
         "search_icon": "/img/search.png",
         "voice_icon": "/img/voice.png",
-        "placeholder": "Find your home by your rules…",
+        "placeholder": "Ask Invest AI about UAE property investments…",
         "button": "Find",
         "chips": [
           {
-            "label": "Dubai",
-            "query": "Show me off-plan apartments in Dubai"
+            "label": "Dubai ROI",
+            "query": "Show me Dubai investment properties with strong ROI"
           },
           {
             "label": "Abu Dhabi",
-            "query": "Find premium homes in Abu Dhabi"
+            "query": "Find premium investment homes in Abu Dhabi"
           },
           {
             "label": "Sea view",
-            "query": "Show me UAE properties with sea view"
+            "query": "Show me UAE waterfront properties with capital growth"
           },
           {
             "label": "Payment plan",
-            "query": "Find projects with flexible payment plans"
+            "query": "Find investment projects with flexible payment plans"
           },
           {
             "label": "Under AED 2M",
-            "query": "Show me properties under AED 2M"
+            "query": "Show me Dubai investment options under AED 2M"
           }
         ],
-        "caption": "Search across 2,000+ off-plan projects in the UAE",
+        "caption": "Invest AI search across premium UAE real estate opportunities",
         "typing_examples": [
-          "Buy an apartment near a park in Dubai",
-          "Villa on Saadiyat Island with sea view",
-          "Off-plan 1–2 bedroom under 3M AED"
+          "Show me Dubai investment properties with strong ROI",
+          "Find luxury off-plan projects for capital growth",
+          "Compare Palm Jumeirah and Downtown Dubai investments"
+        ]
+      }
+    },
+    "cases": {
+      "id": "cases",
+      "eyebrow": "Real transactions",
+      "title": "Real Transactions & Client Results",
+      "subtitle": "Examples of client transactions that generated capital growth ranging from 38% to 123% on invested equity.",
+      "disclaimer": "*Results depend on market timing, investment strategy and the investor’s entry point. Past results do not guarantee future performance.",
+      "cards_aria": "Client transaction examples",
+      "rotation_interval": 3800,
+      "items": [
+        {
+          "title": "Harmony 1, Tilal Al Ghaf, Dubai",
+          "type": "4-bedroom villa",
+          "roi": "+123% ROI",
+          "period": "30 months",
+          "purchase_price": "AED 3.74M",
+          "invested_capital": "AED 2M",
+          "sale_price": "AED 6.6M",
+          "query": "Explain the Harmony 1 Tilal Al Ghaf transaction with 123% ROI"
+        },
+        {
+          "title": "Boutique XII, Al Jaddaf, Dubai",
+          "type": "2-bedroom apartment",
+          "roi": "+69% ROI",
+          "period": "20 months",
+          "purchase_price": "AED 875K",
+          "invested_capital": "AED 437K",
+          "sale_price": "AED 1.18M",
+          "query": "Show me why the Boutique XII Al Jaddaf case generated 69% ROI"
+        },
+        {
+          "title": "Waves, Sobha Hartland, Dubai",
+          "type": "1-bedroom apartment",
+          "roi": "+38% ROI",
+          "period": "8 months",
+          "purchase_price": "AED 1.06M",
+          "invested_capital": "AED 1.06M",
+          "sale_price": "AED 1.35M",
+          "query": "Explain the Waves Sobha Hartland transaction with 38% ROI"
+        },
+        {
+          "title": "Peninsula Three, Business Bay, Dubai",
+          "type": "2-bedroom apartment",
+          "roi": "+48% ROI",
+          "period": "16 months",
+          "purchase_price": "AED 1.93M",
+          "invested_capital": "AED 968K",
+          "sale_price": "AED 2.4M",
+          "query": "Explain the Peninsula Three Business Bay transaction with 48% ROI"
+        },
+        {
+          "title": "The Regent, Town Square, Dubai",
+          "type": "2-bedroom apartment",
+          "roi": "+40% ROI",
+          "period": "24 months",
+          "purchase_price": "AED 1.1M",
+          "invested_capital": "AED 550K",
+          "sale_price": "AED 1.32M",
+          "query": "Explain the Regent Town Square transaction with 40% ROI"
+        },
+        {
+          "title": "W Residences, Downtown, Dubai",
+          "type": "2-bedroom apartment",
+          "roi": "+42% ROI",
+          "period": "18 months",
+          "purchase_price": "AED 2.13M",
+          "invested_capital": "AED 639K",
+          "sale_price": "AED 2.4M",
+          "query": "Explain the W Residences Downtown Dubai transaction with 42% ROI"
+        }
+      ],
+      "ask": {
+        "badge": "Invest AI",
+        "aria": "Ask Invest AI about real client transaction cases",
+        "placeholder": "Ask about ROI, entry price, liquidity or exit timing…",
+        "button": "Ask",
+        "quick_aria": "Client case quick prompts",
+        "typing_examples": [
+          "Which case had the strongest return on invested capital?",
+          "Explain how payment structure can improve ROI",
+          "Show me client cases with strong capital growth",
+          "Which transaction had the fastest exit?"
+        ],
+        "quick_examples": [
+          {
+            "label": "Best ROI",
+            "query": "Which client transaction had the strongest ROI?"
+          },
+          {
+            "label": "Fastest exit",
+            "query": "Which client case had the fastest exit timing?"
+          },
+          {
+            "label": "Capital growth",
+            "query": "Show me examples of capital growth from these cases"
+          }
         ]
       }
     },
     "top_projects": {
-      "eyebrow": "Curated by Primadom AI",
+      "eyebrow": "Curated by Invest AI",
       "title": "Top projects",
-      "subtitle": "A concise selection of premium UAE projects — beach, city, investment and lifestyle options matched to real buyer intent.",
+      "subtitle": "A concise selection of premium UAE projects — beach, city, investment and lifestyle options matched to real investor intent.",
       "cards": [
         {
           "slug": "passo-by-beyond",
@@ -386,13 +550,13 @@
         }
       ],
       "ask": {
-        "collapsed_label": "Ask Primadom AI",
-        "badge": "Primadom AI",
-        "aria": "Ask Primadom AI about top projects",
-        "placeholder": "Ask about top projects, budget or location…",
+        "collapsed_label": "Ask Invest AI",
+        "badge": "Invest AI",
+        "aria": "Ask Invest AI about top projects",
+        "placeholder": "Ask about top projects, ROI, budget or location…",
         "button": "Ask",
         "typing_examples": [
-          "Which top project fits a family near the beach?",
+          "Which top project fits a long-term investor?",
           "Compare Palm Jumeirah projects under AED 10M",
           "Show me investment-focused projects in Dubai",
           "Find premium waterfront homes with payment plans"
@@ -400,9 +564,9 @@
       }
     },
     "top_developers": {
-      "eyebrow": "Leading UAE developers",
+      "eyebrow": "Developer intelligence",
       "title": "Top developers",
-      "subtitle": "Trusted UAE developers behind landmark communities and luxury residences.",
+      "subtitle": "Trusted UAE developers behind landmark communities, luxury residences and long-term investment value.",
       "cards": [
         {
           "key": "omniyat",
@@ -445,25 +609,25 @@
         }
       ],
       "ask": {
-        "collapsed_label": "Ask about developers",
-        "badge": "Primadom AI",
-        "aria": "Ask Primadom AI about UAE developers",
+        "collapsed_label": "Ask Invest AI",
+        "badge": "Invest AI",
+        "aria": "Ask Invest AI about UAE developers",
         "placeholder": "Ask about Emaar, Omniyat, Aldar or developer reputation…",
         "button": "Ask",
         "typing_examples": [
           "Which developer is best for waterfront luxury?",
-          "Compare Emaar and Omniyat projects in Dubai",
-          "Show me Aldar communities for family living",
-          "Which UAE developer is strongest for long-term value?"
+          "Compare Emaar and Omniyat from an investment view",
+          "Show me Aldar communities with long-term value",
+          "Which UAE developer is strongest for capital growth?"
         ]
       }
     },
     "intent_block": {
-      "eyebrow": "Buyer intent routes",
-      "title": "Explore by buyer intent",
-      "subtitle": "Start from the real question: budget, lifestyle, district, developer, family needs or investment logic — then Primadom AI routes the client to matching UAE projects.",
+      "eyebrow": "Investment intent routes",
+      "title": "Explore by investment intent",
+      "subtitle": "Start from the real question: budget, ROI, lifestyle, district, developer, family needs or capital growth — then Invest AI routes the client to matching UAE projects.",
       "routes_aria": "Popular buyer intent routes",
-      "note": "Each route opens a real search path: area pages, developer logic, budget filters and project recommendations.",
+      "note": "Each route opens a real investment path: area pages, developer logic, budget filters and project recommendations.",
       "routes": [
         {
           "label": "Best ROI areas",
@@ -471,9 +635,9 @@
           "query": "Show me the best ROI areas in Dubai and Abu Dhabi"
         },
         {
-          "label": "Family villas",
-          "meta": "Lifestyle",
-          "query": "Find family villas near schools, parks and calm communities"
+          "label": "Capital growth projects",
+          "meta": "Long-term value",
+          "query": "Find UAE projects with strong capital growth potential"
         },
         {
           "label": "Sea view apartments",
@@ -488,7 +652,7 @@
         {
           "label": "Dubai under AED 2M",
           "meta": "Entry budget",
-          "query": "Show me Dubai projects under AED 2M"
+          "query": "Show me Dubai investment projects under AED 2M"
         },
         {
           "label": "Abu Dhabi luxury",
@@ -501,21 +665,21 @@
           "query": "Compare Emaar, Aldar and Omniyat projects"
         },
         {
-          "label": "Best districts to live",
+          "label": "Best districts to invest",
           "meta": "Area match",
-          "query": "Which UAE districts are best for lifestyle and long-term value?"
+          "query": "Which UAE districts are best for investment and long-term value?"
         }
       ],
       "ask": {
-        "eyebrow": "Natural language search",
-        "title": "Ask Primadom AI",
-        "subtitle": "Describe what the client wants in plain language. The system detects intent, area, budget, lifestyle and routes the request to the right project logic.",
-        "badge": "Primadom AI",
-        "aria": "Ask Primadom AI by buyer intent",
-        "placeholder": "Ask by area, budget, lifestyle or investment goal…",
+        "eyebrow": "Natural language investment search",
+        "title": "Ask Invest AI",
+        "subtitle": "Describe what the client wants in plain language. The system detects intent, area, budget, lifestyle and investment logic, then routes the request to the right project.",
+        "badge": "Invest AI",
+        "aria": "Ask Invest AI by investment intent",
+        "placeholder": "Ask by area, budget, ROI or investment goal…",
         "button": "Ask",
         "typing_examples": [
-          "Find a family apartment near a park in Dubai",
+          "Find a family apartment with investment value in Dubai",
           "Which areas are best for ROI under AED 2M?",
           "Compare waterfront projects in Dubai and Abu Dhabi",
           "Show me trusted developers with flexible payment plans"
@@ -526,12 +690,12 @@
             "query": "Which UAE areas have strong ROI under AED 2M?"
           },
           {
-            "label": "Family near schools",
-            "query": "Find family-friendly communities near schools and parks"
+            "label": "Capital growth",
+            "query": "Find projects with strong long-term capital growth"
           },
           {
-            "label": "Waterfront lifestyle",
-            "query": "Show me waterfront projects with lifestyle value"
+            "label": "Waterfront value",
+            "query": "Show me waterfront projects with investment value"
           }
         ]
       }

@@ -1,8 +1,12 @@
 {{ $home := site.Data.site.home }}
 {{ $section := $home.top_projects }}
-{{ $heroSearch := $home.hero.search }}
+{{ $heroSearch := default dict $home.hero.search }}
+{{ $voiceIcon := default "/img/voice.png" $heroSearch.voice_icon }}
 
 {{ if $section }}
+  {{ $ask := $section.ask }}
+  {{ $assistantName := default "Invest AI" $ask.badge }}
+
 <section class="home-top-projects" id="projects">
   <div class="home-top-projects__inner">
 
@@ -47,29 +51,37 @@
       {{ end }}
     </div>
 
-    <div class="top-projects-ask" data-top-projects-ask>
+    <div
+      class="top-projects-ask"
+      data-top-projects-ask
+      data-assistant-name="{{ $assistantName }}"
+    >
       <button class="top-projects-ask__trigger" type="button">
         <span class="top-projects-ask__dot"></span>
-        <span>{{ $section.ask.collapsed_label }}</span>
+        <span>{{ $ask.collapsed_label }}</span>
       </button>
 
       <form
         class="top-projects-ask__form"
         role="search"
-        aria-label="{{ $section.ask.aria }}"
+        aria-label="{{ $ask.aria }}"
       >
-        <button class="top-projects-ask__badge" type="button" aria-label="Collapse Primadom AI search">
+        <button
+          class="top-projects-ask__badge"
+          type="button"
+          aria-label="Collapse {{ $assistantName }} search"
+        >
           <span class="top-projects-ask__badge-dot"></span>
-          <span>{{ $section.ask.badge }}</span>
+          <span>{{ $assistantName }}</span>
         </button>
 
         <input
           class="top-projects-ask__input"
           type="text"
           name="top_projects_q"
-          placeholder="{{ $section.ask.placeholder }}"
+          placeholder="{{ $ask.placeholder }}"
           autocomplete="off"
-          data-typing-examples='{{ $section.ask.typing_examples | jsonify }}'
+          data-typing-examples='{{ $ask.typing_examples | jsonify }}'
         >
 
         <button
@@ -82,7 +94,7 @@
           <span class="top-projects-ask__voice-core" aria-hidden="true">
             <img
               class="top-projects-ask__voice-icon"
-              src="{{ $heroSearch.voice_icon }}"
+              src="{{ $voiceIcon }}"
               alt=""
             >
           </span>
@@ -94,7 +106,7 @@
 
             <div class="top-projects-ask__voice-copy">
               <span class="top-projects-ask__voice-status">Listening…</span>
-              <span class="top-projects-ask__voice-text">Tell Primadom AI what you want</span>
+              <span class="top-projects-ask__voice-text">Tell {{ $assistantName }} what you want</span>
             </div>
 
             <span class="top-projects-ask__voice-bars" aria-hidden="true">
@@ -104,7 +116,7 @@
         </div>
 
         <button class="top-projects-ask__button" type="submit">
-          {{ $section.ask.button }}
+          {{ $ask.button }}
         </button>
       </form>
     </div>
@@ -124,6 +136,7 @@
   const voiceBtn = root.querySelector('.top-projects-ask__voice');
   const voiceStatus = root.querySelector('.top-projects-ask__voice-status');
   const voiceText = root.querySelector('.top-projects-ask__voice-text');
+  const assistantName = root.getAttribute('data-assistant-name') || 'Invest AI';
 
   if (!trigger || !form || !input || !badge) return;
 
@@ -158,11 +171,11 @@
     recognition.interimResults = true;
     recognition.continuous = false;
 
-    recognition.onstart = () => {
-      setVoiceState(true, 'Listening…', 'Tell Primadom AI what you want');
+    recognition.onstart = function () {
+      setVoiceState(true, 'Listening…', 'Tell ' + assistantName + ' what you want');
     };
 
-    recognition.onresult = event => {
+    recognition.onresult = function (event) {
       let transcript = '';
 
       for (let i = event.resultIndex; i < event.results.length; i++) {
@@ -178,16 +191,20 @@
       }
     };
 
-    recognition.onerror = () => {
+    recognition.onerror = function () {
       if (voiceStatus) voiceStatus.textContent = 'Voice paused';
       if (voiceText) voiceText.textContent = 'Type your request or try again';
 
-      window.setTimeout(() => setVoiceState(false), 900);
+      window.setTimeout(function () {
+        setVoiceState(false);
+      }, 900);
     };
 
-    recognition.onend = () => {
+    recognition.onend = function () {
       if (isListening) {
-        window.setTimeout(() => setVoiceState(false), 700);
+        window.setTimeout(function () {
+          setVoiceState(false);
+        }, 700);
       }
     };
   }
@@ -220,7 +237,7 @@
     if (!recognition) {
       setVoiceState(true, 'Voice mode', 'Speech recognition is not supported here');
 
-      voiceFallbackTimer = window.setTimeout(() => {
+      voiceFallbackTimer = window.setTimeout(function () {
         setVoiceState(false);
       }, 2200);
 
@@ -230,9 +247,9 @@
     try {
       recognition.start();
     } catch (e) {
-      setVoiceState(true, 'Listening…', 'Tell Primadom AI what you want');
+      setVoiceState(true, 'Listening…', 'Tell ' + assistantName + ' what you want');
 
-      voiceFallbackTimer = window.setTimeout(() => {
+      voiceFallbackTimer = window.setTimeout(function () {
         setVoiceState(false);
       }, 1600);
     }
@@ -251,7 +268,7 @@
   function openAsk() {
     root.classList.add('is-opening');
 
-    window.setTimeout(() => {
+    window.setTimeout(function () {
       root.classList.add('is-open');
       root.classList.remove('is-opening');
 
@@ -275,7 +292,7 @@
     stopTyping();
     input.setAttribute('placeholder', basePlaceholder);
 
-    window.setTimeout(() => {
+    window.setTimeout(function () {
       root.classList.remove('is-closing');
     }, 420);
   }
@@ -295,7 +312,7 @@
     charIndex++;
 
     if (charIndex >= full.length) {
-      timer = window.setTimeout(() => {
+      timer = window.setTimeout(function () {
         if (paused || isUserActive()) return;
 
         exIndex = (exIndex + 1) % examples.length;
@@ -338,7 +355,7 @@
   badge.addEventListener('click', closeAsk);
 
   if (voiceBtn) {
-    voiceBtn.addEventListener('click', () => {
+    voiceBtn.addEventListener('click', function () {
       if (isListening) {
         stopVoice();
       } else {

@@ -1,9 +1,17 @@
 {{ $home := site.Data.site.home }}
 {{ $section := $home.intent_block }}
-{{ $heroSearch := $home.hero.search }}
+{{ $heroSearch := default dict $home.hero.search }}
+{{ $voiceIcon := default "/img/voice.png" $heroSearch.voice_icon }}
 
 {{ if $section }}
-<section class="home-intent" id="intent" data-intent-block>
+  {{ $assistantName := default "Invest AI" $section.ask.badge }}
+
+<section
+  class="home-intent"
+  id="intent"
+  data-intent-block
+  data-assistant-name="{{ $assistantName }}"
+>
   <div class="home-intent__inner">
 
     <div class="home-intent__panel">
@@ -46,7 +54,7 @@
       <form class="intent-ask__form" role="search">
         <div class="intent-ask__badge" aria-hidden="true">
           <span class="intent-ask__badge-dot"></span>
-          <span>{{ $section.ask.badge }}</span>
+          <span>{{ $assistantName }}</span>
         </div>
 
         <input
@@ -68,7 +76,7 @@
           <span class="intent-ask__voice-core" aria-hidden="true">
             <img
               class="intent-ask__voice-icon"
-              src="{{ $heroSearch.voice_icon }}"
+              src="{{ $voiceIcon | relURL }}"
               alt=""
             >
           </span>
@@ -80,7 +88,7 @@
 
             <div class="intent-ask__voice-copy">
               <span class="intent-ask__voice-status">Listening…</span>
-              <span class="intent-ask__voice-text">Tell Primadom AI what you need</span>
+              <span class="intent-ask__voice-text">Tell {{ $assistantName }} what you need</span>
             </div>
 
             <span class="intent-ask__voice-bars" aria-hidden="true">
@@ -115,14 +123,43 @@
   const root = document.querySelector('[data-intent-block]');
   if (!root) return;
 
+  if (root.dataset.ready === '1') return;
+  root.dataset.ready = '1';
+
   const form = root.querySelector('.intent-ask__form');
   const input = root.querySelector('.intent-ask__input');
   const voiceBtn = root.querySelector('.intent-ask__voice');
   const voiceStatus = root.querySelector('.intent-ask__voice-status');
   const voiceText = root.querySelector('.intent-ask__voice-text');
   const queryButtons = Array.from(root.querySelectorAll('[data-intent-query]'));
+  const assistantName = root.getAttribute('data-assistant-name') || 'Invest AI';
 
   if (!form || !input) return;
+
+  function setResultsQuery(value) {
+    const query = document.getElementById('resultsQuery');
+    if (!query) return;
+
+    if ('value' in query) {
+      query.value = value;
+      query.dispatchEvent(new Event('input', { bubbles: true }));
+    } else {
+      query.textContent = value;
+    }
+  }
+
+  function openResults(value) {
+    const results = document.getElementById('results');
+    if (!results) return;
+
+    if (value) {
+      setResultsQuery(value);
+    }
+
+    results.classList.add('is-open');
+    results.setAttribute('aria-hidden', 'false');
+    results.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
 
   function setInputValue(value) {
     input.value = value || '';
@@ -141,16 +178,8 @@
   form.addEventListener('submit', event => {
     event.preventDefault();
 
-    const results = document.getElementById('results');
-    const query = document.getElementById('resultsQuery');
-
-    if (!results || !query) return;
-
     const value = (input.value || '').trim();
-    if (value) query.textContent = value;
-
-    results.classList.add('is-open');
-    results.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    openResults(value);
   });
 
   /* =========================
@@ -168,7 +197,7 @@
     recognition.continuous = false;
 
     recognition.onstart = () => {
-      setVoiceState(true, 'Listening…', 'Describe area, budget or lifestyle');
+      setVoiceState(true, 'Listening…', 'Tell ' + assistantName + ' what you need');
     };
 
     recognition.onresult = event => {
@@ -182,14 +211,25 @@
 
       if (transcript) {
         input.value = transcript;
-        if (voiceStatus) voiceStatus.textContent = 'Got it';
-        if (voiceText) voiceText.textContent = transcript;
+
+        if (voiceStatus) {
+          voiceStatus.textContent = 'Got it';
+        }
+
+        if (voiceText) {
+          voiceText.textContent = transcript;
+        }
       }
     };
 
     recognition.onerror = () => {
-      if (voiceStatus) voiceStatus.textContent = 'Voice paused';
-      if (voiceText) voiceText.textContent = 'Type your request or try again';
+      if (voiceStatus) {
+        voiceStatus.textContent = 'Voice paused';
+      }
+
+      if (voiceText) {
+        voiceText.textContent = 'Type your request or try again';
+      }
 
       window.setTimeout(() => setVoiceState(false), 900);
     };
@@ -239,7 +279,7 @@
     try {
       recognition.start();
     } catch (e) {
-      setVoiceState(true, 'Listening…', 'Describe area, budget or lifestyle');
+      setVoiceState(true, 'Listening…', 'Tell ' + assistantName + ' what you need');
 
       voiceFallbackTimer = window.setTimeout(() => {
         setVoiceState(false);

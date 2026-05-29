@@ -55,10 +55,10 @@
 {{ end }}
 
 {{ $askHints := slice
-  (printf "Compare %s with similar Palm Jumeirah projects" $name)
+  (printf "Compare %s with similar UAE projects" $name)
   (printf "Show me payment plan and unit options for %s" $name)
   (printf "Is %s better for living or investment?" $name)
-  (printf "Explain location, beach access and nearby landmarks")
+  (printf "Explain location, access and nearby landmarks")
 }}
 
 {{ with $p.ask_hints }}
@@ -123,10 +123,10 @@
 
     </article>
 
-    <form id="project-ai-search" class="pd-project-ask" aria-label="Ask Primadom AI about this project">
+    <form id="project-ai-search" class="pd-project-ask" aria-label="Ask Invest AI about this project">
       <div class="pd-project-ask__badge">
         <span></span>
-        Primadom AI
+        Invest AI
       </div>
 
       <input
@@ -157,7 +157,7 @@
 
           <div>
             <span class="pd-project-ask__voice-status">Listening…</span>
-            <span class="pd-project-ask__voice-text">Ask about this project</span>
+            <span class="pd-project-ask__voice-text">Ask Invest AI about this project</span>
           </div>
 
           <span class="pd-project-ask__voice-bars" aria-hidden="true">
@@ -279,8 +279,14 @@
     const query = document.getElementById('resultsQuery');
 
     if (results && query) {
-      if (value) query.textContent = value;
+      if (value) {
+        query.value = value;
+        query.textContent = value;
+        query.dispatchEvent(new Event('input', { bubbles: true }));
+      }
+
       results.classList.add('is-open');
+      results.setAttribute('aria-hidden', 'false');
       results.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
   });
@@ -388,7 +394,7 @@
     recognition.continuous = false;
 
     recognition.onstart = () => {
-      setVoiceState(true, 'Listening…', 'Ask about this project');
+      setVoiceState(true, 'Listening…', 'Ask Invest AI about this project');
     };
 
     recognition.onresult = event => {
@@ -455,7 +461,7 @@
     try {
       recognition.start();
     } catch (e) {
-      setVoiceState(true, 'Listening…', 'Ask about this project');
+      setVoiceState(true, 'Listening…', 'Ask Invest AI about this project');
 
       fallbackTimer = window.setTimeout(() => {
         setVoiceState(false);
