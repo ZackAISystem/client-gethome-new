@@ -4,7 +4,7 @@
 {{ $voiceIcon := default "/img/voice.png" $heroSearch.voice_icon }}
 
 {{ if $section }}
-  {{ $assistantName := default "Wizi AI" $section.ask.badge }}
+  {{ $assistantName := default "GetHome AI" $section.ask.badge }}
 
 <section
   class="home-intent"
@@ -132,7 +132,7 @@
   const voiceStatus = root.querySelector('.intent-ask__voice-status');
   const voiceText = root.querySelector('.intent-ask__voice-text');
   const queryButtons = Array.from(root.querySelectorAll('[data-intent-query]'));
-  const assistantName = root.getAttribute('data-assistant-name') || 'Wizi AI';
+  const assistantName = root.getAttribute('data-assistant-name') || 'GetHome AI';
 
   if (!form || !input) return;
 

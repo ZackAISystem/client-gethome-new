@@ -1,5 +1,5 @@
-baseURL = "https://client-wizi.pages.dev/"
-title = "Wizi Properties AI System"
+baseURL = "https://client-gethome-new.pages.dev/"
+title = "GetHome AI System"
 languageCode = "en"
 defaultContentLanguage = "en"
 defaultContentLanguageInSubdir = true
@@ -39,9 +39,9 @@ enableRobotsTXT = true
     contentDir = "content"
 
 [params]
-  brand = "Wizi Properties"
-  system_name = "Wizi Properties AI System"
-  assistant_name = "Wizi AI"
+  brand = "GetHome"
+  system_name = "GetHome AI System"
+  assistant_name = "GetHome AI"
   role = "UAE Real Estate Advisory"
   market = "UAE real estate investment"
   location = "Dubai, UAE"

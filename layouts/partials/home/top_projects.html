@@ -5,7 +5,7 @@
 
 {{ if $section }}
   {{ $ask := $section.ask }}
-  {{ $assistantName := default "Wizi AI" $ask.badge }}
+  {{ $assistantName := default "GetHome AI" $ask.badge }}
 
 <section class="home-top-projects" id="projects">
   <div class="home-top-projects__inner">
@@ -136,7 +136,7 @@
   const voiceBtn = root.querySelector('.top-projects-ask__voice');
   const voiceStatus = root.querySelector('.top-projects-ask__voice-status');
   const voiceText = root.querySelector('.top-projects-ask__voice-text');
-  const assistantName = root.getAttribute('data-assistant-name') || 'Wizi AI';
+  const assistantName = root.getAttribute('data-assistant-name') || 'GetHome AI';
 
   if (!trigger || !form || !input || !badge) return;
 

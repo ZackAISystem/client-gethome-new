@@ -7,14 +7,14 @@
   {{ $projects := site.Data.projects }}
 
   {{/* ---------- assistant ---------- */}}
-  {{ $assistantName := "Wizi AI" }}
+  {{ $assistantName := "GetHome AI" }}
 
   <!-- fixed search under header -->
   <div class="results__sticky">
     <div class="results__sticky-inner">
       <div class="results__bar">
 
-        <button class="results__brand" type="button" aria-label="Close results and return to Wizi AI">
+        <button class="results__brand" type="button" aria-label="Close results and return to GetHome AI">
           <span class="results__brand-dot"></span>
           <span>{{ $assistantName }}</span>
         </button>
@@ -363,7 +363,7 @@
       input.focus();
 
       updateQueryState();
-      setVoice(true, 'Listening…', 'Tell Wizi AI what you want');
+      setVoice(true, 'Listening…', 'Tell GetHome AI what you want');
     };
 
     recognition.onresult = function (event) {

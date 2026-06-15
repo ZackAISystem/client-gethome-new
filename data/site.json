@@ -1,49 +1,49 @@
 {
   "brand": {
-    "name": "Wizi Properties",
+    "name": "GetHome",
     "logo_header": "",
     "logo_footer": ""
   },
   "contacts": {
     "phone": {
-      "label": "+971 58 580 6176",
-      "href": "tel:+971585806176"
+      "label": "+971 58 508 91 05",
+      "href": "tel:+971585089105"
     },
     "email": {
-      "label": "info@wiziproperty.ae",
-      "href": "mailto:info@wiziproperty.ae"
+      "label": "info@gethome.ae",
+      "href": "mailto:info@gethome.ae"
     },
     "whatsapp": {
       "label": "WhatsApp",
-      "href": "https://wa.me/971585806176"
+      "href": "https://wa.me/971585089105"
     },
     "website": {
-      "label": "wiziproperty.ae",
-      "href": "https://wiziproperty.ae/"
+      "label": "gethome.ae",
+      "href": "https://gethome.ae/en/"
     }
   },
   "whatsapp": {
-    "phone": "971585806176"
+    "phone": "971585089105"
   },
   "wa_routing": {
     "ru": {
       "phones": [
-        "971585806176"
+        "971585089105"
       ]
     },
     "en": {
       "phones": [
-        "971585806176"
+        "971585089105"
       ]
     },
     "ar": {
       "phones": [
-        "971585806176"
+        "971585089105"
       ]
     },
     "hi": {
       "phones": [
-        "971585806176"
+        "971585089105"
       ]
     }
   },
@@ -66,8 +66,8 @@
       "down_payment": "Down Payment",
       "payment_plan": "Payment Plan",
       "description": "Description",
-      "home_caption": "Wizi AI search across premium UAE real estate opportunities",
-      "search_placeholder": "Ask Wizi AI about UAE property investments…",
+      "home_caption": "GetHome AI search across premium UAE real estate opportunities",
+      "search_placeholder": "Ask GetHome AI about UAE property investments…",
       "clear": "Clear",
       "results_search_placeholder": "Type your search…",
       "dubai": "Dubai",
@@ -98,8 +98,8 @@
       "down_payment": "Первый взнос",
       "payment_plan": "План оплаты",
       "description": "Описание",
-      "home_caption": "Wizi AI поиск по премиальной недвижимости ОАЭ",
-      "search_placeholder": "Спросите Wizi AI об инвестициях в недвижимость ОАЭ…",
+      "home_caption": "GetHome AI поиск по премиальной недвижимости ОАЭ",
+      "search_placeholder": "Спросите GetHome AI об инвестициях в недвижимость ОАЭ…",
       "clear": "Очистить",
       "results_search_placeholder": "Введите ваш запрос…",
       "dubai": "Дубай",
@@ -130,8 +130,8 @@
       "down_payment": "الدفعة الأولى",
       "payment_plan": "خطة الدفع",
       "description": "الوصف",
-      "home_caption": "بحث Wizi AI ضمن فرص العقارات الفاخرة في الإمارات",
-      "search_placeholder": "اسأل Wizi AI عن استثمارات العقارات في الإمارات…",
+      "home_caption": "بحث GetHome AI ضمن فرص العقارات الفاخرة في الإمارات",
+      "search_placeholder": "اسأل GetHome AI عن استثمارات العقارات في الإمارات…",
       "clear": "مسح",
       "results_search_placeholder": "اكتب بحثك…",
       "dubai": "دبي",
@@ -162,8 +162,8 @@
       "down_payment": "डाउन पेमेंट",
       "payment_plan": "पेमेंट प्लान",
       "description": "विवरण",
-      "home_caption": "UAE की प्रीमियम रियल एस्टेट अवसरों में Wizi AI खोज",
-      "search_placeholder": "UAE property investments के बारे में Wizi AI से पूछें…",
+      "home_caption": "UAE की प्रीमियम रियल एस्टेट अवसरों में GetHome AI खोज",
+      "search_placeholder": "UAE property investments के बारे में GetHome AI से पूछें…",
       "clear": "क्लियर",
       "results_search_placeholder": "अपनी खोज लिखें…",
       "dubai": "दुबई",
@@ -180,60 +180,65 @@
   "project_cta_pdf": {
     "label": "Get full project PDF",
     "messages": {
-      "en": "Hello! I’m interested in the project {project} via Wizi AI System and would like more details and the full PDF. Project link: {url}",
-      "ru": "Здравствуйте! Меня интересует проект {project} через Wizi AI System. Хочу получить более подробную информацию и полный PDF. Ссылка на проект: {url}",
-      "ar": "مرحبًا! أنا مهتم بمشروع {project} عبر Wizi AI System وأرغب في الحصول على مزيد من التفاصيل وملف PDF الكامل. رابط المشروع: {url}",
-      "hi": "नमस्ते! मुझे Wizi AI System के माध्यम से {project} प्रोजेक्ट में रुचि है और मैं अधिक जानकारी और पूरा PDF प्राप्त करना चाहता/चाहती हूँ। प्रोजेक्ट लिंक: {url}"
+      "en": "Hello! I’m interested in the project {project} via GetHome AI System and would like more details and the full PDF. Project link: {url}",
+      "ru": "Здравствуйте! Меня интересует проект {project} через GetHome AI System. Хочу получить более подробную информацию и полный PDF. Ссылка на проект: {url}",
+      "ar": "مرحبًا! أنا مهتم بمشروع {project} عبر GetHome AI System وأرغب في الحصول على مزيد من التفاصيل وملف PDF الكامل. رابط المشروع: {url}",
+      "hi": "नमस्ते! मुझे GetHome AI System के माध्यम से {project} प्रोजेक्ट में रुचि है और मैं अधिक जानकारी और पूरा PDF प्राप्त करना चाहता/चाहती हूँ। प्रोजेक्ट लिंक: {url}"
     }
   },
   "project_cta_call": {
     "label": "Request a call",
     "messages": {
-      "en": "Hello! Please call me back regarding the project {project} via Wizi AI System. Project link: {url}",
-      "ru": "Здравствуйте! Пожалуйста, перезвоните мне по проекту {project} через Wizi AI System. Ссылка на проект: {url}",
-      "ar": "مرحبًا! من فضلك اتصل بي بخصوص مشروع {project} عبر Wizi AI System. رابط المشروع: {url}",
-      "hi": "नमस्ते! कृपया Wizi AI System के माध्यम से {project} प्रोजेक्ट के बारे में मुझे कॉल बैक करें। प्रोजेक्ट लिंक: {url}"
+      "en": "Hello! Please call me back regarding the project {project} via GetHome AI System. Project link: {url}",
+      "ru": "Здравствуйте! Пожалуйста, перезвоните мне по проекту {project} через GetHome AI System. Ссылка на проект: {url}",
+      "ar": "مرحبًا! من فضلك اتصل بي بخصوص مشروع {project} عبر GetHome AI System. رابط المشروع: {url}",
+      "hi": "नमस्ते! कृपया GetHome AI System के माध्यम से {project} प्रोजेक्ट के बारे में मुझे कॉल बैक करें। प्रोजेक्ट लिंक: {url}"
     }
   },
   "address": {
-    "text": "Dubai, UAE"
+    "text": "The One Tower, Office 2421, Sheikh Zayed Road, Barsha Heights, Dubai, UAE"
   },
   "socials": [
     {
       "name": "Instagram",
       "icon": "/icons/instagram.png",
-      "url": "https://www.instagram.com/wizi.properties/"
+      "url": "https://www.instagram.com/gethome.properties/"
     },
     {
       "name": "LinkedIn",
       "icon": "/icons/linkedin.png",
-      "url": "https://www.linkedin.com/company/wizi-properties-llc?originalSubdomain=ae"
+      "url": "https://www.linkedin.com/company/gethome-properties/"
     },
     {
       "name": "Telegram",
       "icon": "/icons/telegram.png",
-      "url": "https://telegram.com"
+      "url": "https://t.me/GetHome_Dubai"
+    },
+    {
+      "name": "Facebook",
+      "icon": "/icons/facebook.png",
+      "url": "https://www.facebook.com/"
     },
     {
       "name": "WhatsApp",
       "icon": "/icons/whatsapp.png",
-      "url": "https://wa.me/971585806176"
+      "url": "https://wa.me/971585089105"
     }
   ],
   "footer": {
-    "title": "UAE property investments, guided by Wizi Properties",
-    "subtitle": "Wizi AI System helps clients move from broad interest to the right project, district, developer and investment logic — faster, cleaner and with Wizi Properties’ advisory focus.",
+    "title": "UAE property investments, guided by GetHome",
+    "subtitle": "GetHome AI System helps clients move from broad interest to the right project, district, developer and investment logic — faster, cleaner and with GetHome’s advisory focus.",
     "chips": [
       "UAE off-plan",
-      "Wizi AI",
+      "GetHome AI",
       "Private advisory"
     ],
-    "copyright": "© Wizi Properties — All rights reserved"
+    "copyright": "© GetHome — All rights reserved"
   },
   "home": {
     "hero": {
       "header": {
-        "badge": "WIZI PROPERTIES",
+        "badge": "GETHOME",
         "nav_aria": "Main navigation",
         "nav": [
           {
@@ -262,12 +267,12 @@
           "href": "#generalLeadModal"
         }
       },
-      "name": "Wizi Properties",
+      "name": "GetHome",
       "role": "UAE Real Estate Advisory",
       "lead": "Real estate advisory focused on capital appreciation, strong returns and long-term value across the UAE market.",
       "image": {
-        "src": "/img/personal/wizi.png",
-        "alt": "Wizi Properties, UAE real estate advisory"
+        "src": "/img/personal/gethome-hero.png",
+        "alt": "GetHome, UAE real estate advisory"
       },
       "insight_card": {
         "title": "UAE Market Insights in 2026",
@@ -293,7 +298,7 @@
       },
       "track_card": {
         "eyebrow": "Personal track record",
-        "aria": "Wizi Properties real estate advisory track record",
+        "aria": "GetHome real estate advisory track record",
         "stats": [
           {
             "value": "10",
@@ -314,7 +319,7 @@
         ]
       },
       "cta_primary": {
-        "label": "Start with Wizi AI",
+        "label": "Start with GetHome AI",
         "href": "#search"
       },
       "cta_secondary": {
@@ -366,10 +371,10 @@
         }
       ],
       "search": {
-        "aria": "Wizi AI property investment search",
+        "aria": "GetHome AI property investment search",
         "search_icon": "/img/search.png",
         "voice_icon": "/img/voice.png",
-        "placeholder": "Ask Wizi AI about UAE property investments…",
+        "placeholder": "Ask GetHome AI about UAE property investments…",
         "button": "Find",
         "chips": [
           {
@@ -393,7 +398,7 @@
             "query": "Show me Dubai investment options under AED 2M"
           }
         ],
-        "caption": "Wizi AI search across premium UAE real estate opportunities",
+        "caption": "GetHome AI search across premium UAE real estate opportunities",
         "typing_examples": [
           "Show me Dubai investment properties with strong ROI",
           "Find luxury off-plan projects for capital growth",
@@ -472,8 +477,8 @@
         }
       ],
       "ask": {
-        "badge": "Wizi AI",
-        "aria": "Ask Wizi AI about real client transaction cases",
+        "badge": "GetHome AI",
+        "aria": "Ask GetHome AI about real client transaction cases",
         "placeholder": "Ask about ROI, entry price, liquidity or exit timing…",
         "button": "Ask",
         "quick_aria": "Client case quick prompts",
@@ -500,7 +505,7 @@
       }
     },
     "top_projects": {
-      "eyebrow": "Curated by Wizi AI",
+      "eyebrow": "Curated by GetHome AI",
       "title": "Top projects",
       "subtitle": "A concise selection of premium UAE projects — beach, city, investment and lifestyle options matched to real investor intent.",
       "cards": [
@@ -554,9 +559,9 @@
         }
       ],
       "ask": {
-        "collapsed_label": "Ask Wizi AI",
-        "badge": "Wizi AI",
-        "aria": "Ask Wizi AI about top projects",
+        "collapsed_label": "Ask GetHome AI",
+        "badge": "GetHome AI",
+        "aria": "Ask GetHome AI about top projects",
         "placeholder": "Ask about top projects, ROI, budget or location…",
         "button": "Ask",
         "typing_examples": [
@@ -613,9 +618,9 @@
         }
       ],
       "ask": {
-        "collapsed_label": "Ask Wizi AI",
-        "badge": "Wizi AI",
-        "aria": "Ask Wizi AI about UAE developers",
+        "collapsed_label": "Ask GetHome AI",
+        "badge": "GetHome AI",
+        "aria": "Ask GetHome AI about UAE developers",
         "placeholder": "Ask about Emaar, Omniyat, Aldar or developer reputation…",
         "button": "Ask",
         "typing_examples": [
@@ -629,7 +634,7 @@
     "intent_block": {
       "eyebrow": "Investment intent routes",
       "title": "Explore by investment intent",
-      "subtitle": "Start from the real question: budget, ROI, lifestyle, district, developer, family needs or capital growth — then Wizi AI routes the client to matching UAE projects.",
+      "subtitle": "Start from the real question: budget, ROI, lifestyle, district, developer, family needs or capital growth — then GetHome AI routes the client to matching UAE projects.",
       "routes_aria": "Popular buyer intent routes",
       "note": "Each route opens a real investment path: area pages, developer logic, budget filters and project recommendations.",
       "routes": [
@@ -676,10 +681,10 @@
       ],
       "ask": {
         "eyebrow": "Natural language investment search",
-        "title": "Ask Wizi AI",
+        "title": "Ask GetHome AI",
         "subtitle": "Describe what the client wants in plain language. The system detects intent, area, budget, lifestyle and investment logic, then routes the request to the right project.",
-        "badge": "Wizi AI",
-        "aria": "Ask Wizi AI by investment intent",
+        "badge": "GetHome AI",
+        "aria": "Ask GetHome AI by investment intent",
         "placeholder": "Ask by area, budget, ROI or investment goal…",
         "button": "Ask",
         "typing_examples": [

@@ -4,7 +4,7 @@
 {{ $heroSearch := default dict $home.hero.search }}
 {{ $voiceIcon := default "/img/voice.png" $heroSearch.voice_icon }}
 {{ $ask := $cases.ask }}
-{{ $assistantName := default "Wizi AI" $ask.badge }}
+{{ $assistantName := default "GetHome AI" $ask.badge }}
 
 <section class="cases-section" id="{{ $cases.id | default "cases" }}">
   <div class="cases-section__bg" aria-hidden="true"></div>
@@ -97,7 +97,7 @@
     >
       <button class="cases-ask__trigger" type="button">
         <span class="cases-ask__dot"></span>
-        <span>{{ $ask.collapsed_label | default "Ask Wizi AI" }}</span>
+        <span>{{ $ask.collapsed_label | default "Ask GetHome AI" }}</span>
       </button>
 
       <form
@@ -183,7 +183,7 @@
   const voiceBtn = askRoot.querySelector('.cases-ask__voice');
   const voiceStatus = askRoot.querySelector('.cases-ask__voice-status');
   const voiceText = askRoot.querySelector('.cases-ask__voice-text');
-  const assistantName = askRoot.getAttribute('data-assistant-name') || 'Wizi AI';
+  const assistantName = askRoot.getAttribute('data-assistant-name') || 'GetHome AI';
 
   if (!section || !slides.length || !cards.length || !trigger || !form || !input || !badge) return;
 
