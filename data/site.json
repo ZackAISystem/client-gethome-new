@@ -1,45 +1,49 @@
 {
   "brand": {
-    "name": "Alexey Andrienko",
+    "name": "Wizi Properties",
     "logo_header": "",
     "logo_footer": ""
   },
   "contacts": {
     "phone": {
-      "label": "+971 58 858 9528",
-      "href": "tel:+971588589528"
+      "label": "+971 58 580 6176",
+      "href": "tel:+971585806176"
     },
     "email": {
-      "label": "andrienko.dxb@gmail.com",
-      "href": "mailto:andrienko.dxb@gmail.com"
+      "label": "info@wiziproperty.ae",
+      "href": "mailto:info@wiziproperty.ae"
     },
     "whatsapp": {
       "label": "WhatsApp",
-      "href": "https://wa.me/971588589528"
+      "href": "https://wa.me/971585806176"
+    },
+    "website": {
+      "label": "wiziproperty.ae",
+      "href": "https://wiziproperty.ae/"
     }
   },
   "whatsapp": {
-    "phone": "971588589528"
+    "phone": "971585806176"
   },
   "wa_routing": {
     "ru": {
       "phones": [
-        "971588589528"
+        "971585806176"
       ]
     },
     "en": {
       "phones": [
-        "971588589528"
+        "971585806176"
       ]
     },
     "ar": {
       "phones": [
-        "971588589528"
+        "971585806176"
       ]
     },
     "hi": {
       "phones": [
-        "971588589528"
+        "971585806176"
       ]
     }
   },
@@ -62,8 +66,8 @@
       "down_payment": "Down Payment",
       "payment_plan": "Payment Plan",
       "description": "Description",
-      "home_caption": "Invest AI search across premium UAE real estate opportunities",
-      "search_placeholder": "Ask Invest AI about UAE property investments…",
+      "home_caption": "Wizi AI search across premium UAE real estate opportunities",
+      "search_placeholder": "Ask Wizi AI about UAE property investments…",
       "clear": "Clear",
       "results_search_placeholder": "Type your search…",
       "dubai": "Dubai",
@@ -94,8 +98,8 @@
       "down_payment": "Первый взнос",
       "payment_plan": "План оплаты",
       "description": "Описание",
-      "home_caption": "Invest AI поиск по премиальной недвижимости ОАЭ",
-      "search_placeholder": "Спросите Invest AI об инвестициях в недвижимость ОАЭ…",
+      "home_caption": "Wizi AI поиск по премиальной недвижимости ОАЭ",
+      "search_placeholder": "Спросите Wizi AI об инвестициях в недвижимость ОАЭ…",
       "clear": "Очистить",
       "results_search_placeholder": "Введите ваш запрос…",
       "dubai": "Дубай",
@@ -126,8 +130,8 @@
       "down_payment": "الدفعة الأولى",
       "payment_plan": "خطة الدفع",
       "description": "الوصف",
-      "home_caption": "بحث Invest AI ضمن فرص العقارات الفاخرة في الإمارات",
-      "search_placeholder": "اسأل Invest AI عن استثمارات العقارات في الإمارات…",
+      "home_caption": "بحث Wizi AI ضمن فرص العقارات الفاخرة في الإمارات",
+      "search_placeholder": "اسأل Wizi AI عن استثمارات العقارات في الإمارات…",
       "clear": "مسح",
       "results_search_placeholder": "اكتب بحثك…",
       "dubai": "دبي",
@@ -158,8 +162,8 @@
       "down_payment": "डाउन पेमेंट",
       "payment_plan": "पेमेंट प्लान",
       "description": "विवरण",
-      "home_caption": "UAE की प्रीमियम रियल एस्टेट अवसरों में Invest AI खोज",
-      "search_placeholder": "UAE property investments के बारे में Invest AI से पूछें…",
+      "home_caption": "UAE की प्रीमियम रियल एस्टेट अवसरों में Wizi AI खोज",
+      "search_placeholder": "UAE property investments के बारे में Wizi AI से पूछें…",
       "clear": "क्लियर",
       "results_search_placeholder": "अपनी खोज लिखें…",
       "dubai": "दुबई",
@@ -176,19 +180,19 @@
   "project_cta_pdf": {
     "label": "Get full project PDF",
     "messages": {
-      "en": "Hello! I’m interested in the project {project} via Alex AI System and would like more details and the full PDF. Project link: {url}",
-      "ru": "Здравствуйте! Меня интересует проект {project} через Alex AI System. Хочу получить более подробную информацию и полный PDF. Ссылка на проект: {url}",
-      "ar": "مرحبًا! أنا مهتم بمشروع {project} عبر Alex AI System وأرغب في الحصول على مزيد من التفاصيل وملف PDF الكامل. رابط المشروع: {url}",
-      "hi": "नमस्ते! मुझे Alex AI System के माध्यम से {project} प्रोजेक्ट में रुचि है और मैं अधिक जानकारी और पूरा PDF प्राप्त करना चाहता/चाहती हूँ। प्रोजेक्ट लिंक: {url}"
+      "en": "Hello! I’m interested in the project {project} via Wizi AI System and would like more details and the full PDF. Project link: {url}",
+      "ru": "Здравствуйте! Меня интересует проект {project} через Wizi AI System. Хочу получить более подробную информацию и полный PDF. Ссылка на проект: {url}",
+      "ar": "مرحبًا! أنا مهتم بمشروع {project} عبر Wizi AI System وأرغب في الحصول على مزيد من التفاصيل وملف PDF الكامل. رابط المشروع: {url}",
+      "hi": "नमस्ते! मुझे Wizi AI System के माध्यम से {project} प्रोजेक्ट में रुचि है और मैं अधिक जानकारी और पूरा PDF प्राप्त करना चाहता/चाहती हूँ। प्रोजेक्ट लिंक: {url}"
     }
   },
   "project_cta_call": {
     "label": "Request a call",
     "messages": {
-      "en": "Hello! Please call me back regarding the project {project} via Alex AI System. Project link: {url}",
-      "ru": "Здравствуйте! Пожалуйста, перезвоните мне по проекту {project} через Alex AI System. Ссылка на проект: {url}",
-      "ar": "مرحبًا! من فضلك اتصل بي بخصوص مشروع {project} عبر Alex AI System. رابط المشروع: {url}",
-      "hi": "नमस्ते! कृपया Alex AI System के माध्यम से {project} प्रोजेक्ट के बारे में मुझे कॉल बैक करें। प्रोजेक्ट लिंक: {url}"
+      "en": "Hello! Please call me back regarding the project {project} via Wizi AI System. Project link: {url}",
+      "ru": "Здравствуйте! Пожалуйста, перезвоните мне по проекту {project} через Wizi AI System. Ссылка на проект: {url}",
+      "ar": "مرحبًا! من فضلك اتصل بي بخصوص مشروع {project} عبر Wizi AI System. رابط المشروع: {url}",
+      "hi": "नमस्ते! कृपया Wizi AI System के माध्यम से {project} प्रोजेक्ट के बारे में मुझे कॉल बैक करें। प्रोजेक्ट लिंक: {url}"
     }
   },
   "address": {
@@ -198,38 +202,38 @@
     {
       "name": "Instagram",
       "icon": "/icons/instagram.png",
-      "url": "https://www.instagram.com/alexeyandrienko/"
+      "url": "https://www.instagram.com/wizi.properties/"
     },
     {
       "name": "LinkedIn",
       "icon": "/icons/linkedin.png",
-      "url": "https://www.linkedin.com/in/alexey-andrienko/"
+      "url": "https://www.linkedin.com/company/wizi-properties-llc?originalSubdomain=ae"
     },
     {
       "name": "Telegram",
       "icon": "/icons/telegram.png",
-      "url": "https://t.me/alexeyandrienko_bot"
+      "url": "https://telegram.com"
     },
     {
       "name": "WhatsApp",
       "icon": "/icons/whatsapp.png",
-      "url": "https://wa.me/971588589528"
+      "url": "https://wa.me/971585806176"
     }
   ],
   "footer": {
-    "title": "UAE property investments, guided by real advisory",
-    "subtitle": "Alex AI System helps clients move from broad interest to the right project, district, developer and investment logic — faster, cleaner and with Alexey Andrienko’s advisory focus.",
+    "title": "UAE property investments, guided by Wizi Properties",
+    "subtitle": "Wizi AI System helps clients move from broad interest to the right project, district, developer and investment logic — faster, cleaner and with Wizi Properties’ advisory focus.",
     "chips": [
       "UAE off-plan",
-      "Invest AI",
+      "Wizi AI",
       "Private advisory"
     ],
-    "copyright": "© Alexey Andrienko — All rights reserved"
+    "copyright": "© Wizi Properties — All rights reserved"
   },
   "home": {
     "hero": {
       "header": {
-        "badge": "ALEXEY ANDRIENKO",
+        "badge": "WIZI PROPERTIES",
         "nav_aria": "Main navigation",
         "nav": [
           {
@@ -258,12 +262,12 @@
           "href": "#generalLeadModal"
         }
       },
-      "name": "Alexey Andrienko",
-      "role": "Senior Investment Advisor",
+      "name": "Wizi Properties",
+      "role": "UAE Real Estate Advisory",
       "lead": "Real estate advisory focused on capital appreciation, strong returns and long-term value across the UAE market.",
       "image": {
-        "src": "/img/personal/alex-hero.png",
-        "alt": "Alexey Andrienko, Senior Investment Advisor in UAE real estate"
+        "src": "/img/personal/wizi.png",
+        "alt": "Wizi Properties, UAE real estate advisory"
       },
       "insight_card": {
         "title": "UAE Market Insights in 2026",
@@ -289,7 +293,7 @@
       },
       "track_card": {
         "eyebrow": "Personal track record",
-        "aria": "Alexey Andrienko investment advisory track record",
+        "aria": "Wizi Properties real estate advisory track record",
         "stats": [
           {
             "value": "10",
@@ -300,17 +304,17 @@
             "label": "completed transactions"
           },
           {
-            "value": "$95M+",
+            "value": "$100M+",
             "label": "closed sales volume"
           },
           {
-            "value": "$65M+",
+            "value": "$50M+",
             "label": "assets under management"
           }
         ]
       },
       "cta_primary": {
-        "label": "Start with Alex",
+        "label": "Start with Wizi AI",
         "href": "#search"
       },
       "cta_secondary": {
@@ -362,10 +366,10 @@
         }
       ],
       "search": {
-        "aria": "Invest AI property investment search",
+        "aria": "Wizi AI property investment search",
         "search_icon": "/img/search.png",
         "voice_icon": "/img/voice.png",
-        "placeholder": "Ask Invest AI about UAE property investments…",
+        "placeholder": "Ask Wizi AI about UAE property investments…",
         "button": "Find",
         "chips": [
           {
@@ -389,7 +393,7 @@
             "query": "Show me Dubai investment options under AED 2M"
           }
         ],
-        "caption": "Invest AI search across premium UAE real estate opportunities",
+        "caption": "Wizi AI search across premium UAE real estate opportunities",
         "typing_examples": [
           "Show me Dubai investment properties with strong ROI",
           "Find luxury off-plan projects for capital growth",
@@ -468,8 +472,8 @@
         }
       ],
       "ask": {
-        "badge": "Invest AI",
-        "aria": "Ask Invest AI about real client transaction cases",
+        "badge": "Wizi AI",
+        "aria": "Ask Wizi AI about real client transaction cases",
         "placeholder": "Ask about ROI, entry price, liquidity or exit timing…",
         "button": "Ask",
         "quick_aria": "Client case quick prompts",
@@ -496,7 +500,7 @@
       }
     },
     "top_projects": {
-      "eyebrow": "Curated by Invest AI",
+      "eyebrow": "Curated by Wizi AI",
       "title": "Top projects",
       "subtitle": "A concise selection of premium UAE projects — beach, city, investment and lifestyle options matched to real investor intent.",
       "cards": [
@@ -550,9 +554,9 @@
         }
       ],
       "ask": {
-        "collapsed_label": "Ask Invest AI",
-        "badge": "Invest AI",
-        "aria": "Ask Invest AI about top projects",
+        "collapsed_label": "Ask Wizi AI",
+        "badge": "Wizi AI",
+        "aria": "Ask Wizi AI about top projects",
         "placeholder": "Ask about top projects, ROI, budget or location…",
         "button": "Ask",
         "typing_examples": [
@@ -609,9 +613,9 @@
         }
       ],
       "ask": {
-        "collapsed_label": "Ask Invest AI",
-        "badge": "Invest AI",
-        "aria": "Ask Invest AI about UAE developers",
+        "collapsed_label": "Ask Wizi AI",
+        "badge": "Wizi AI",
+        "aria": "Ask Wizi AI about UAE developers",
         "placeholder": "Ask about Emaar, Omniyat, Aldar or developer reputation…",
         "button": "Ask",
         "typing_examples": [
@@ -625,7 +629,7 @@
     "intent_block": {
       "eyebrow": "Investment intent routes",
       "title": "Explore by investment intent",
-      "subtitle": "Start from the real question: budget, ROI, lifestyle, district, developer, family needs or capital growth — then Invest AI routes the client to matching UAE projects.",
+      "subtitle": "Start from the real question: budget, ROI, lifestyle, district, developer, family needs or capital growth — then Wizi AI routes the client to matching UAE projects.",
       "routes_aria": "Popular buyer intent routes",
       "note": "Each route opens a real investment path: area pages, developer logic, budget filters and project recommendations.",
       "routes": [
@@ -672,10 +676,10 @@
       ],
       "ask": {
         "eyebrow": "Natural language investment search",
-        "title": "Ask Invest AI",
+        "title": "Ask Wizi AI",
         "subtitle": "Describe what the client wants in plain language. The system detects intent, area, budget, lifestyle and investment logic, then routes the request to the right project.",
-        "badge": "Invest AI",
-        "aria": "Ask Invest AI by investment intent",
+        "badge": "Wizi AI",
+        "aria": "Ask Wizi AI by investment intent",
         "placeholder": "Ask by area, budget, ROI or investment goal…",
         "button": "Ask",
         "typing_examples": [

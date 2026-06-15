@@ -4,42 +4,42 @@
 @import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap");
 
 /* =========================
-   Theme / Alexey AI System
+   Theme / Zack AI System
 ========================= */
 :root {
   --font-main: "Montserrat", sans-serif;
 
-  /* Alexey core palette */
-  --alex-bg: #080808;
-  --alex-bg-soft: #111111;
-  --alex-card: rgba(255, 255, 255, 0.055);
-  --alex-card-strong: rgba(255, 255, 255, 0.085);
-  --alex-line: rgba(255, 255, 255, 0.145);
-  --alex-line-strong: rgba(255, 255, 255, 0.22);
+  /* Zack core palette */
+  --zack-bg: #080808;
+  --zack-bg-soft: #111111;
+  --zack-card: rgba(255, 255, 255, 0.055);
+  --zack-card-strong: rgba(255, 255, 255, 0.085);
+  --zack-line: rgba(255, 255, 255, 0.145);
+  --zack-line-strong: rgba(255, 255, 255, 0.22);
 
-  --alex-text: #f6f2ec;
-  --alex-muted: rgba(246, 242, 236, 0.68);
-  --alex-muted-soft: rgba(246, 242, 236, 0.46);
+  --zack-text: #f6f2ec;
+  --zack-muted: rgba(246, 242, 236, 0.68);
+  --zack-muted-soft: rgba(246, 242, 236, 0.46);
 
-  --alex-gold: #d7c4a0;
-  --alex-gold-light: #fff3d6;
-  --alex-gold-dark: #a89468;
+  --zack-gold: #d7c4a0;
+  --zack-gold-light: #fff3d6;
+  --zack-gold-dark: #a89468;
 
   /* CTA gradient only */
-  --alex-cta-left: #2f3c50;
-  --alex-cta-right: #171c24;
-  --alex-cta-hover-left: #374760;
-  --alex-cta-hover-right: #202632;
+  --zack-cta-left: #2f3c50;
+  --zack-cta-right: #171c24;
+  --zack-cta-hover-left: #374760;
+  --zack-cta-hover-right: #202632;
 
-  --alex-glass: rgba(255, 255, 255, 0.055);
-  --alex-glass-strong: rgba(255, 255, 255, 0.11);
-  --alex-glass-border: rgba(255, 255, 255, 0.145);
+  --zack-glass: rgba(255, 255, 255, 0.055);
+  --zack-glass-strong: rgba(255, 255, 255, 0.11);
+  --zack-glass-border: rgba(255, 255, 255, 0.145);
 
-  --alex-shadow: 0 18px 60px rgba(0, 0, 0, 0.25);
-  --alex-shadow-strong: 0 24px 70px rgba(0, 0, 0, 0.34);
+  --zack-shadow: 0 18px 60px rgba(0, 0, 0, 0.25);
+  --zack-shadow-strong: 0 24px 70px rgba(0, 0, 0, 0.34);
 
-  --alex-radius: 34px;
-  --alex-max: 1420px;
+  --zack-radius: 34px;
+  --zack-max: 1420px;
 
   /* Compatibility aliases for old blocks */
   --primadom-white: #ffffff;
@@ -76,13 +76,13 @@ body {
 
 body {
   font-family: var(--font-main);
-  background: var(--alex-bg);
-  color: var(--alex-text);
+  background: var(--zack-bg);
+  color: var(--zack-text);
   line-height: 1.5;
   font-weight: 400;
 }
 
-/* убираем возможные белые поля от внешних wrappers */
+/* СѓР±РёСЂР°РµРј РІРѕР·РјРѕР¶РЅС‹Рµ Р±РµР»С‹Рµ РїРѕР»СЏ РѕС‚ РІРЅРµС€РЅРёС… wrappers */
 body > main,
 body > .page,
 .page,
@@ -101,8 +101,8 @@ body > .page,
    Layout helpers
 ========================= */
 .container {
-  width: min(calc(100% - 72px), var(--alex-max));
-  max-width: var(--alex-max);
+  width: min(calc(100% - 72px), var(--zack-max));
+  max-width: var(--zack-max);
   margin: 0 auto;
   padding: 0;
 }
@@ -238,8 +238,8 @@ h6 {
   color: #ffffff;
   background: linear-gradient(
     90deg,
-    var(--alex-cta-left) 0%,
-    var(--alex-cta-right) 100%
+    var(--zack-cta-left) 0%,
+    var(--zack-cta-right) 100%
   );
   border: 0;
   box-shadow: 0 16px 42px rgba(0, 0, 0, 0.28);
@@ -251,14 +251,14 @@ h6 {
   filter: brightness(1.08);
   background: linear-gradient(
     90deg,
-    var(--alex-cta-hover-left) 0%,
-    var(--alex-cta-hover-right) 100%
+    var(--zack-cta-hover-left) 0%,
+    var(--zack-cta-hover-right) 100%
   );
   box-shadow: 0 18px 48px rgba(0, 0, 0, 0.34);
 }
 
 /* =========================
-   Header / Alexey Andrienko
+   Header / Zack AI System
    Fixed compact glass header
 ========================= */
 .site-header {
@@ -318,12 +318,12 @@ h6 {
   padding: 0 22px 0 18px;
   border-radius: 999px;
 
-  color: var(--alex-text) !important;
-  background: var(--alex-glass);
-  border: 1px solid var(--alex-glass-border);
+  color: var(--zack-text) !important;
+  background: var(--zack-glass);
+  border: 1px solid var(--zack-glass-border);
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.12),
-    var(--alex-shadow);
+    var(--zack-shadow);
 
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
@@ -341,7 +341,7 @@ h6 {
   border-color: rgba(255, 255, 255, 0.22);
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.16),
-    var(--alex-shadow-strong);
+    var(--zack-shadow-strong);
 }
 
 /* Only logo dot changed */
@@ -358,8 +358,8 @@ h6 {
   border-radius: 50%;
   background: linear-gradient(
     90deg,
-    var(--alex-cta-left) 0%,
-    var(--alex-cta-right) 100%
+    var(--zack-cta-left) 0%,
+    var(--zack-cta-right) 100%
   );
   border: 0;
   box-shadow: none;
@@ -379,7 +379,7 @@ h6 {
 .site-header__badge-text {
   display: inline-block;
 
-  color: var(--alex-text) !important;
+  color: var(--zack-text) !important;
   font-size: 13px;
   font-weight: 650;
   line-height: 1;
@@ -402,11 +402,11 @@ h6 {
   padding: 5px;
   border-radius: 999px;
 
-  background: var(--alex-glass);
-  border: 1px solid var(--alex-glass-border);
+  background: var(--zack-glass);
+  border: 1px solid var(--zack-glass-border);
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.12),
-    var(--alex-shadow);
+    var(--zack-shadow);
 
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
@@ -424,7 +424,7 @@ h6 {
   border-color: rgba(255, 255, 255, 0.22);
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.16),
-    var(--alex-shadow-strong);
+    var(--zack-shadow-strong);
 }
 
 .site-header__nav-link {
@@ -491,8 +491,8 @@ h6 {
   color: #ffffff !important;
   background: linear-gradient(
     90deg,
-    var(--alex-cta-left) 0%,
-    var(--alex-cta-right) 100%
+    var(--zack-cta-left) 0%,
+    var(--zack-cta-right) 100%
   );
   border: 0;
 
@@ -517,8 +517,8 @@ h6 {
   transform: translateY(-2px);
   background: linear-gradient(
     90deg,
-    var(--alex-cta-hover-left) 0%,
-    var(--alex-cta-hover-right) 100%
+    var(--zack-cta-hover-left) 0%,
+    var(--zack-cta-hover-right) 100%
   );
   box-shadow: 0 18px 48px rgba(0, 0, 0, 0.34);
 }
@@ -528,8 +528,8 @@ h6 {
   color: #ffffff !important;
   background: linear-gradient(
     90deg,
-    var(--alex-cta-left) 0%,
-    var(--alex-cta-right) 100%
+    var(--zack-cta-left) 0%,
+    var(--zack-cta-right) 100%
   ) !important;
   border: 0 !important;
   box-shadow: 0 16px 42px rgba(0, 0, 0, 0.28) !important;
@@ -540,8 +540,8 @@ h6 {
   filter: brightness(1.08);
   background: linear-gradient(
     90deg,
-    var(--alex-cta-hover-left) 0%,
-    var(--alex-cta-hover-right) 100%
+    var(--zack-cta-hover-left) 0%,
+    var(--zack-cta-hover-right) 100%
   ) !important;
   box-shadow: 0 18px 48px rgba(0, 0, 0, 0.34) !important;
 }
@@ -556,8 +556,8 @@ h6 {
   color: #ffffff !important;
   background: linear-gradient(
     90deg,
-    var(--alex-cta-left) 0%,
-    var(--alex-cta-right) 100%
+    var(--zack-cta-left) 0%,
+    var(--zack-cta-right) 100%
   ) !important;
   border: 0 !important;
   box-shadow: 0 16px 42px rgba(0, 0, 0, 0.28) !important;
@@ -573,8 +573,8 @@ h6 {
   filter: brightness(1.08);
   background: linear-gradient(
     90deg,
-    var(--alex-cta-hover-left) 0%,
-    var(--alex-cta-hover-right) 100%
+    var(--zack-cta-hover-left) 0%,
+    var(--zack-cta-hover-right) 100%
   ) !important;
   box-shadow: 0 18px 48px rgba(0, 0, 0, 0.34) !important;
 }
@@ -678,7 +678,7 @@ h6 {
   }
 }
 /* =========================
-   Alexey Personal Hero
+   Zack AI System Hero
 ========================= */
 
 .alex-hero {
@@ -785,15 +785,15 @@ h6 {
   position: relative;
   z-index: 2;
 
-  width: min(815px, 118%);
+  width: min(720px, 108%);
   max-width: none;
-  max-height: calc(100vh - 64px);
+  max-height: calc(100vh - 104px);
   height: auto;
 
   object-fit: contain;
   object-position: center top;
 
-  transform: translate(42px, -46px);
+  transform: translate(26px, -18px);
 
   filter:
     drop-shadow(0 34px 82px rgba(0, 0, 0, 0.34))
@@ -1986,7 +1986,7 @@ h6 {
 }
 
 /* =========================
-   Ask Invest AI — Cases
+   Ask Zack AI вЂ” Cases
 ========================= */
 
 .cases-ask {
@@ -2809,7 +2809,7 @@ h6 {
   --search-bg-3: #171c24;
   --search-bg-4: #090a0d;
 
-  /* CTA only — lighter serious metallic blue */
+  /* CTA only вЂ” lighter serious metallic blue */
   --search-accent-left: #5a6d88;
   --search-accent-right: #2d3a50;
   --search-accent-hover-left: #667b99;
@@ -4077,7 +4077,7 @@ h6 {
 }
 
 /* =========================
-   Ask Invest AI — Projects
+   Ask Zack AI вЂ” Projects
 ========================= */
 .top-projects-ask {
   position: relative;
@@ -4350,7 +4350,7 @@ h6 {
 }
 
 /* =========================
-   Voice button — EXACT Home Search colors
+   Voice button вЂ” EXACT Home Search colors
 ========================= */
 
 .top-projects-ask__voice {
@@ -4512,7 +4512,7 @@ h6 {
 }
 
 /* =========================
-   Voice popover — EXACT Home Search colors
+   Voice popover вЂ” EXACT Home Search colors
 ========================= */
 
 .top-projects-ask__voice-popover {
@@ -5291,7 +5291,7 @@ h6 {
 }
 
 /* =========================
-   Voice Ask Controls — same palette as Search
+   Voice Ask Controls вЂ” same palette as Search
 ========================= */
 .top-developers-ask__form.is-voice-active {
   border-color: rgba(47, 60, 80, 0.50);
@@ -5452,7 +5452,7 @@ h6 {
 }
 
 /* =========================
-   Voice Popover — same palette as Search
+   Voice Popover вЂ” same palette as Search
 ========================= */
 .top-developers-ask__voice-popover {
   position: absolute;
@@ -5852,7 +5852,7 @@ h6 {
 }
 
 /* =========================
-   Home Intent Block — compact
+   Home Intent Block вЂ” compact
 ========================= */
 .home-intent {
   --intent-bg-light-1: #f8f5ef;
@@ -6731,7 +6731,7 @@ h6 {
 }
 
 /* =========================
-  Results — Invest AI Search Output
+  Results вЂ” Zack AI Search Output
 ========================= */
 
 .results {
@@ -6849,7 +6849,7 @@ h6 {
 }
 
 /* =========================
-  Brand / Invest AI
+  Brand / Zack AI
   blue transparent pill
 ========================= */
 
@@ -7437,7 +7437,7 @@ h6 {
 }
 
 /* =========================
-  Results Grid — 4 columns
+  Results Grid вЂ” 4 columns
 ========================= */
 
 .results__grid {
@@ -7877,7 +7877,7 @@ body.rtl .price__value {
   }
 }
 /* =========================
-   Project Page 2026 — Alexey Andrienko / Invest AI
+   Project Page 2026 вЂ” Zack AI System / Zack AI
 ========================= */
 
 /* local bidi safety */
@@ -7889,7 +7889,7 @@ body.rtl .price__value {
 }
 
 /* =========================
-   Project Header — same style as main header
+   Project Header вЂ” same style as main header
 ========================= */
 
 .pd-header {
@@ -7951,14 +7951,14 @@ body.rtl .price__value {
   padding: 0 22px 0 18px;
   border-radius: 999px;
 
-  color: var(--alex-text, #f6f2ec) !important;
+  color: var(--zack-text, #f6f2ec) !important;
 
-  background: var(--alex-glass, rgba(255, 255, 255, 0.055));
-  border: 1px solid var(--alex-glass-border, rgba(255, 255, 255, 0.145));
+  background: var(--zack-glass, rgba(255, 255, 255, 0.055));
+  border: 1px solid var(--zack-glass-border, rgba(255, 255, 255, 0.145));
 
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.12),
-    var(--alex-shadow, 0 18px 60px rgba(0, 0, 0, 0.25));
+    var(--zack-shadow, 0 18px 60px rgba(0, 0, 0, 0.25));
 
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
@@ -7978,7 +7978,7 @@ body.rtl .price__value {
 
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.16),
-    var(--alex-shadow-strong, 0 24px 70px rgba(0, 0, 0, 0.34));
+    var(--zack-shadow-strong, 0 24px 70px rgba(0, 0, 0, 0.34));
 }
 
 .pd-header__badge-dot {
@@ -7996,8 +7996,8 @@ body.rtl .price__value {
   background:
     linear-gradient(
       90deg,
-      var(--alex-cta-left, #2f3c50) 0%,
-      var(--alex-cta-right, #171c24) 100%
+      var(--zack-cta-left, #2f3c50) 0%,
+      var(--zack-cta-right, #171c24) 100%
     );
 
   border: 0;
@@ -8018,7 +8018,7 @@ body.rtl .price__value {
 .pd-header__badge-text {
   display: inline-block;
 
-  color: var(--alex-text, #f6f2ec) !important;
+  color: var(--zack-text, #f6f2ec) !important;
   font-size: 13px;
   font-weight: 650;
   line-height: 1;
@@ -8044,12 +8044,12 @@ body.rtl .price__value {
   padding: 5px;
   border-radius: 999px;
 
-  background: var(--alex-glass, rgba(255, 255, 255, 0.055));
-  border: 1px solid var(--alex-glass-border, rgba(255, 255, 255, 0.145));
+  background: var(--zack-glass, rgba(255, 255, 255, 0.055));
+  border: 1px solid var(--zack-glass-border, rgba(255, 255, 255, 0.145));
 
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.12),
-    var(--alex-shadow, 0 18px 60px rgba(0, 0, 0, 0.25));
+    var(--zack-shadow, 0 18px 60px rgba(0, 0, 0, 0.25));
 
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
@@ -8069,7 +8069,7 @@ body.rtl .price__value {
 
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.16),
-    var(--alex-shadow-strong, 0 24px 70px rgba(0, 0, 0, 0.34));
+    var(--zack-shadow-strong, 0 24px 70px rgba(0, 0, 0, 0.34));
 }
 
 .pd-header__nav-link {
@@ -8137,7 +8137,7 @@ body.rtl .price__value {
 }
 
 /* =========================
-   CTA — same as main header
+   CTA вЂ” same as main header
 ========================= */
 
 .pd-header__right {
@@ -8162,8 +8162,8 @@ body.rtl .price__value {
   background:
     linear-gradient(
       90deg,
-      var(--alex-cta-left, #2f3c50) 0%,
-      var(--alex-cta-right, #171c24) 100%
+      var(--zack-cta-left, #2f3c50) 0%,
+      var(--zack-cta-right, #171c24) 100%
     );
 
   border: 0;
@@ -8192,8 +8192,8 @@ body.rtl .price__value {
   background:
     linear-gradient(
       90deg,
-      var(--alex-cta-hover-left, #374760) 0%,
-      var(--alex-cta-hover-right, #202632) 100%
+      var(--zack-cta-hover-left, #374760) 0%,
+      var(--zack-cta-hover-right, #202632) 100%
     );
 
   box-shadow: 0 18px 48px rgba(0, 0, 0, 0.34);
@@ -9693,7 +9693,7 @@ body.rtl .pd-project-actions {
 }
 
 /* =========================
-   Project Lead Modal — Alexey / Invest AI
+   Project Lead Modal вЂ” Alexey / Zack AI
 ========================= */
 
 html.pd-modal-open {
@@ -10129,7 +10129,7 @@ html.pd-modal-open {
 }
 
 /* =========================
-   Voice Button — same effect as search
+   Voice Button вЂ” same effect as search
 ========================= */
 
 .pd-lead-voice {
@@ -10301,7 +10301,7 @@ html.pd-modal-open {
 }
 
 /* =========================
-   Voice Popover — same as search
+   Voice Popover вЂ” same as search
 ========================= */
 
 .pd-lead-voice-popover {
@@ -10649,7 +10649,7 @@ html.pd-modal-open {
   }
 }
 /* =========================
-   Footer — Alexey Andrienko
+   Footer вЂ” Zack AI System
 ========================= */
 
 .site-footer {
@@ -11246,4 +11246,671 @@ body.rtl .site-footer__bottom {
 body.rtl .site-footer__contacts,
 body.rtl .site-footer__social {
   direction: ltr;
+}
+
+/* =========================
+   Zack variable compatibility aliases
+========================= */
+:root {
+  --alex-bg: var(--zack-bg);
+  --alex-bg-soft: var(--zack-bg-soft);
+  --alex-card: var(--zack-card);
+  --alex-card-strong: var(--zack-card-strong);
+  --alex-line: var(--zack-line);
+  --alex-line-strong: var(--zack-line-strong);
+  --alex-text: var(--zack-text);
+  --alex-muted: var(--zack-muted);
+  --alex-muted-soft: var(--zack-muted-soft);
+  --alex-gold: var(--zack-gold);
+  --alex-gold-light: var(--zack-gold-light);
+  --alex-gold-dark: var(--zack-gold-dark);
+  --alex-cta-left: var(--zack-cta-left);
+  --alex-cta-right: var(--zack-cta-right);
+  --alex-cta-hover-left: var(--zack-cta-hover-left);
+  --alex-cta-hover-right: var(--zack-cta-hover-right);
+  --alex-glass: var(--zack-glass);
+  --alex-glass-strong: var(--zack-glass-strong);
+  --alex-glass-border: var(--zack-glass-border);
+  --alex-shadow: var(--zack-shadow);
+  --alex-shadow-strong: var(--zack-shadow-strong);
+  --alex-radius: var(--zack-radius);
+  --alex-max: var(--zack-max);
+}
+
+
+/* =========================================================
+   Zack AI System вЂ” no-photo hero + founder block + compact block fixes
+   Uses old premium glass metrics, radii, typography and CTA patterns.
+========================================================= */
+
+.zack-main-hero {
+  position: relative;
+  min-height: 100vh;
+  padding: 118px 40px 54px;
+  overflow: hidden;
+  color: #ffffff;
+  font-family: var(--font-main);
+  background:
+    radial-gradient(circle at 80% 18%, rgba(90, 109, 136, 0.14), transparent 34%),
+    radial-gradient(circle at 18% 12%, rgba(255, 255, 255, 0.035), transparent 30%),
+    linear-gradient(135deg, #07090d 0%, #0b1017 42%, #171c24 100%);
+}
+
+.zack-main-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.026) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.022) 1px, transparent 1px);
+  background-size: 82px 82px;
+  opacity: 0.13;
+  pointer-events: none;
+}
+
+.zack-main-hero__inner {
+  position: relative;
+  z-index: 2;
+  width: min(1420px, calc(100% - 72px));
+  min-height: calc(100vh - 172px);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 0.92fr 1.08fr;
+  align-items: center;
+  gap: clamp(48px, 5vw, 86px);
+}
+
+.zack-main-hero__eyebrow,
+.zack-block-eyebrow {
+  margin: 0 0 22px;
+  color: rgba(255, 255, 255, 0.68);
+  font-size: 12px;
+  font-weight: 560;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+}
+
+.zack-main-hero__title {
+  max-width: 760px;
+  margin: 0;
+  font-size: clamp(58px, 5.9vw, 102px);
+  font-weight: 620;
+  line-height: 0.94;
+  letter-spacing: -0.082em;
+  color: transparent;
+  background:
+    linear-gradient(115deg, #ffffff 0%, #f5f6f8 24%, #cbd2dc 46%, #ffffff 63%, #aeb8c7 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+.zack-main-hero__lead {
+  max-width: 720px;
+  margin: 28px 0 0;
+  color: rgba(255, 255, 255, 0.70);
+  font-size: clamp(18px, 1.35vw, 23px);
+  line-height: 1.36;
+  letter-spacing: -0.04em;
+}
+
+.zack-main-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 34px;
+}
+
+.zack-main-hero__cta,
+.zack-section-cta {
+  min-height: 56px;
+  padding: 0 28px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: #ffffff !important;
+  background: linear-gradient(90deg, var(--zack-cta-left) 0%, var(--zack-cta-right) 100%) !important;
+  box-shadow: 0 16px 42px rgba(0, 0, 0, 0.28) !important;
+  font-size: 15px;
+  font-weight: 600;
+  transition: transform .22s ease, filter .22s ease, box-shadow .22s ease;
+}
+
+.zack-main-hero__cta:hover,
+.zack-section-cta:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.08);
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.34) !important;
+}
+
+.zack-main-hero__ghost {
+  min-height: 56px;
+  padding: 0 28px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255, 255, 255, 0.86) !important;
+  background: rgba(255, 255, 255, 0.055);
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.09), 0 12px 32px rgba(0,0,0,.16);
+  backdrop-filter: blur(18px);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.zack-main-hero__panel {
+  position: relative;
+  padding: 28px;
+  border-radius: 34px;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 20% 14%, rgba(255, 255, 255, 0.13), transparent 35%),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.095), rgba(255, 255, 255, 0.042));
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 28px 78px rgba(0, 0, 0, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.13);
+  backdrop-filter: blur(26px);
+  -webkit-backdrop-filter: blur(26px);
+}
+
+.zack-main-hero__panel-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+}
+
+.zack-main-hero__panel-badge {
+  height: 42px;
+  padding: 0 18px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: rgba(255,255,255,.72);
+  background: rgba(255,255,255,.065);
+  border: 1px solid rgba(255,255,255,.12);
+  font-size: 12px;
+  font-weight: 650;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+
+.zack-main-hero__panel-badge::before,
+.zack-dot::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 0 8px rgba(90,109,136,.14), 0 0 20px rgba(90,109,136,.56);
+}
+
+.zack-main-hero__metrics {
+  margin-top: 26px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.zack-main-hero__metric {
+  min-height: 112px;
+  padding: 20px;
+  border-radius: 24px;
+  background: rgba(255,255,255,.062);
+  border: 1px solid rgba(255,255,255,.105);
+}
+
+.zack-main-hero__metric strong {
+  display: block;
+  color: #fff;
+  font-size: 34px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.06em;
+}
+
+.zack-main-hero__metric span {
+  display: block;
+  margin-top: 10px;
+  color: rgba(255,255,255,.58);
+  font-size: 13px;
+  line-height: 1.16;
+}
+
+.zack-main-hero__flow {
+  margin-top: 14px;
+  min-height: 118px;
+  padding: 20px;
+  border-radius: 24px;
+  background: rgba(255,255,255,.052);
+  border: 1px solid rgba(255,255,255,.105);
+}
+
+.zack-main-hero__flow h3 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 560;
+  letter-spacing: -0.05em;
+}
+
+.zack-main-hero__flow p {
+  margin: 12px 0 0;
+  color: rgba(255,255,255,.62);
+  font-size: 15px;
+  line-height: 1.42;
+}
+
+.zack-main-hero .home-search__photo-search {
+  position: relative;
+  left: auto;
+  right: auto;
+  bottom: auto;
+  margin-top: 18px;
+  width: 100%;
+}
+
+/* Make old blocks more compact and aligned for Zack */
+.cases-section,
+.home-top-projects,
+.home-top-developers,
+.home-intent,
+.home-search {
+  scroll-margin-top: 110px;
+}
+
+/* Founder block */
+.zack-founder {
+  position: relative;
+  padding: 94px 0;
+  overflow: hidden;
+  color: #ffffff;
+  background:
+    radial-gradient(circle at 82% 18%, rgba(90,109,136,.16), transparent 34%),
+    radial-gradient(circle at 16% 12%, rgba(255,255,255,.035), transparent 30%),
+    linear-gradient(135deg, #07090d 0%, #0b1017 42%, #171c24 100%);
+}
+
+.zack-founder::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255,255,255,.026) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.022) 1px, transparent 1px);
+  background-size: 82px 82px;
+  opacity: .13;
+}
+
+.zack-founder__inner {
+  position: relative;
+  z-index: 1;
+  width: min(1420px, calc(100% - 72px));
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: .82fr 1.18fr;
+  gap: 54px;
+  align-items: center;
+}
+
+.zack-founder__media {
+  position: relative;
+  min-height: 560px;
+  border-radius: 34px;
+  padding: 24px;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 20% 14%, rgba(255,255,255,.13), transparent 35%),
+    linear-gradient(135deg, rgba(255,255,255,.095), rgba(255,255,255,.042));
+  border: 1px solid rgba(255,255,255,.14);
+  box-shadow: 0 28px 78px rgba(0,0,0,.24), inset 0 1px 0 rgba(255,255,255,.13);
+}
+
+.zack-founder__media img {
+  width: 100%;
+  height: 512px;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 28px;
+}
+
+.zack-founder__tag {
+  position: absolute;
+  left: 48px;
+  right: 48px;
+  bottom: 48px;
+  min-height: 58px;
+  padding: 14px 20px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: rgba(255,255,255,.86);
+  background: rgba(8,8,8,.46);
+  border: 1px solid rgba(255,255,255,.14);
+  backdrop-filter: blur(18px);
+  font-size: 12px;
+  font-weight: 650;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+}
+
+.zack-founder__copy h2 {
+  max-width: 820px;
+  margin: 0;
+  font-size: clamp(44px, 4.6vw, 76px);
+  font-weight: 620;
+  line-height: .98;
+  letter-spacing: -.078em;
+}
+
+.zack-founder__copy p {
+  max-width: 760px;
+  margin: 26px 0 0;
+  color: rgba(246,242,236,.62);
+  font-size: 19px;
+  line-height: 1.45;
+  letter-spacing: -.034em;
+}
+
+.zack-founder__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 30px;
+}
+
+.zack-founder__chips span {
+  height: 42px;
+  padding: 0 16px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  color: rgba(246,242,236,.72);
+  background: rgba(255,255,255,.055);
+  border: 1px solid rgba(255,255,255,.12);
+  font-size: 13px;
+  font-weight: 530;
+}
+
+/* Final CTA */
+.zack-final-cta {
+  position: relative;
+  padding: 96px 0;
+  text-align: center;
+  color: #ffffff;
+  background:
+    radial-gradient(circle at 50% 0%, rgba(90,109,136,.18), transparent 34%),
+    linear-gradient(135deg, #07090d 0%, #0b1017 42%, #171c24 100%);
+}
+
+.zack-final-cta__inner {
+  width: min(920px, calc(100% - 72px));
+  margin: 0 auto;
+}
+
+.zack-final-cta h2 {
+  margin: 0;
+  font-size: clamp(44px, 4.6vw, 76px);
+  font-weight: 620;
+  line-height: .98;
+  letter-spacing: -.078em;
+}
+
+.zack-final-cta p {
+  max-width: 760px;
+  margin: 26px auto 0;
+  color: rgba(246,242,236,.62);
+  font-size: 19px;
+  line-height: 1.45;
+}
+
+.zack-final-cta__actions {
+  margin-top: 32px;
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+/* Shared Zack Ask block based on old compact Ask pattern */
+.zack-block-ask {
+  width: 100%;
+  margin: 34px auto 0;
+  display: flex;
+  justify-content: center;
+}
+
+.zack-block-ask__trigger {
+  min-width: 230px;
+  height: 56px;
+  padding: 0 26px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: #ffffff;
+  background: linear-gradient(90deg, var(--zack-cta-left) 0%, var(--zack-cta-right) 100%);
+  box-shadow: 0 18px 48px rgba(0,0,0,.28);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.zack-block-ask__trigger::before {
+  content: "";
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 0 8px rgba(90,109,136,.14), 0 0 20px rgba(90,109,136,.56);
+}
+
+.zack-block-ask__form {
+  width: min(980px, 100%);
+  min-height: 72px;
+  padding: 10px;
+  border-radius: 999px;
+  display: none;
+  align-items: center;
+  gap: 10px;
+  background:
+    radial-gradient(circle at 20% 14%, rgba(255,255,255,.13), transparent 35%),
+    linear-gradient(135deg, rgba(255,255,255,.095), rgba(255,255,255,.042));
+  border: 1px solid rgba(255,255,255,.14);
+  box-shadow: 0 28px 78px rgba(0,0,0,.22), inset 0 1px 0 rgba(255,255,255,.13);
+  backdrop-filter: blur(26px);
+}
+
+.zack-block-ask.is-open .zack-block-ask__trigger {
+  display: none;
+}
+
+.zack-block-ask.is-open .zack-block-ask__form {
+  display: flex;
+}
+
+.zack-block-ask__badge {
+  height: 52px;
+  padding: 0 18px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: rgba(246,242,236,.76);
+  background: rgba(255,255,255,.065);
+  border: 1px solid rgba(255,255,255,.12);
+  font-size: 12px;
+  font-weight: 650;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+
+.zack-block-ask__badge::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 0 8px rgba(90,109,136,.14), 0 0 20px rgba(90,109,136,.56);
+}
+
+.zack-block-ask__input {
+  flex: 1;
+  min-width: 0;
+  height: 52px;
+  border: 0;
+  outline: 0;
+  color: #fff;
+  background: transparent;
+  font-size: 16px;
+  font-weight: 430;
+}
+
+.zack-block-ask__input::placeholder {
+  color: rgba(246,242,236,.42);
+}
+
+.zack-block-ask__button {
+  height: 52px;
+  padding: 0 24px;
+  border-radius: 999px;
+  color: #fff;
+  background: linear-gradient(90deg, var(--zack-cta-left) 0%, var(--zack-cta-right) 100%);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.zack-block-ask__close {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  color: rgba(255,255,255,.74);
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(255,255,255,.12);
+  font-size: 22px;
+  line-height: 1;
+}
+
+/* Footer */
+.site-footer {
+  padding: 34px 0;
+  color: rgba(246,242,236,.52);
+  background: #080808;
+  border-top: 1px solid rgba(255,255,255,.10);
+}
+
+.site-footer__inner {
+  width: min(1420px, calc(100% - 72px));
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.site-footer strong {
+  display: block;
+  color: rgba(246,242,236,.82);
+  font-size: 13px;
+  font-weight: 650;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+}
+
+.site-footer span,
+.site-footer a {
+  color: rgba(246,242,236,.58) !important;
+  font-size: 13px;
+}
+
+/* Mobile */
+@media (max-width: 1120px) {
+  .zack-main-hero__inner,
+  .zack-founder__inner {
+    grid-template-columns: 1fr;
+  }
+
+  .zack-main-hero {
+    min-height: auto;
+  }
+}
+
+@media (max-width: 720px) {
+  .zack-main-hero,
+  .zack-founder,
+  .zack-final-cta {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .zack-main-hero__inner,
+  .zack-founder__inner,
+  .zack-final-cta__inner,
+  .site-footer__inner {
+    width: calc(100% - 28px);
+  }
+
+  .zack-main-hero__title,
+  .zack-founder__copy h2,
+  .zack-final-cta h2 {
+    font-size: 42px;
+  }
+
+  .zack-main-hero__metrics {
+    grid-template-columns: 1fr;
+  }
+
+  .zack-block-ask__form {
+    border-radius: 28px;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .zack-block-ask__badge,
+  .zack-block-ask__button,
+  .zack-block-ask__close {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .zack-founder__media {
+    min-height: auto;
+  }
+
+  .zack-founder__media img {
+    height: 420px;
+  }
+}
+
+/* Clean default pages */
+.zack-clean-page {
+  min-height: 100vh;
+  padding: 150px 0 90px;
+  color: #ffffff;
+  background:
+    radial-gradient(circle at 82% 18%, rgba(90, 109, 136, 0.16), transparent 34%),
+    radial-gradient(circle at 16% 12%, rgba(255, 255, 255, 0.035), transparent 30%),
+    linear-gradient(135deg, #07090d 0%, #0b1017 42%, #171c24 100%);
+}
+.zack-clean-page__inner {
+  width: min(980px, calc(100% - 80px));
+  margin: 0 auto;
+}
+.zack-clean-page h1 {
+  max-width: 860px;
+  margin: 0;
+  font-size: clamp(46px, 5vw, 82px);
+  font-weight: 620;
+  line-height: 0.98;
+  letter-spacing: -0.078em;
+}
+.zack-clean-page p,
+.zack-clean-page__content {
+  max-width: 720px;
+  margin: 28px 0 0;
+  color: rgba(246, 242, 236, 0.62);
+  font-size: 19px;
+  line-height: 1.55;
 }

@@ -1,7 +1,7 @@
 {{ $voiceIcon := site.Data.site.home.hero.search.voice_icon | default "/img/icons/mic.svg" }}
 
-{{ $preparedText := "Hello, I would like to book a call with Alexey Andrienko about UAE real estate investments." }}
-{{ $placeholderText := "Tell Invest AI what you are looking for: area, budget, lifestyle, investment goal or developer..." }}
+{{ $preparedText := "Hello, I would like to book a call with Wizi Properties about UAE real estate investments." }}
+{{ $placeholderText := "Tell Wizi AI what you are looking for: area, budget, lifestyle, investment goal or developer..." }}
 
 <div class="pd-lead-modal" id="generalLeadModal" aria-hidden="true">
   <div class="pd-lead-modal__backdrop" data-general-lead-close></div>
@@ -14,17 +14,17 @@
     <div class="pd-lead-modal__head">
       <span class="pd-lead-modal__eyebrow">Private request</span>
 
-      <h2>Book a call with Alexey Andrienko</h2>
+      <h2>Book a call with Wizi Properties</h2>
 
       <p>
-        Tell us what you are looking for. Add your contact details or record a short voice note for Invest AI.
+        Tell us what you are looking for. Add your contact details or record a short voice note for Wizi AI.
       </p>
     </div>
 
     <form class="pd-lead-form" data-general-lead-form>
       <input type="hidden" name="source" value="home_header_book_call">
-      <input type="hidden" name="system" value="Alex AI System">
-      <input type="hidden" name="assistant" value="Invest AI">
+      <input type="hidden" name="system" value="Wizi AI System">
+      <input type="hidden" name="assistant" value="Wizi AI">
 
       <div class="pd-lead-form__grid">
         <label class="pd-lead-field">
@@ -49,7 +49,7 @@
         <div class="pd-lead-ai-row">
           <div class="pd-lead-ai-row__badge">
             <i></i>
-            Invest AI
+            Wizi AI
           </div>
 
           <textarea
@@ -78,7 +78,7 @@
 
               <div class="pd-lead-voice-popover__copy">
                 <span class="pd-lead-voice-popover__status">Listening…</span>
-                <span class="pd-lead-voice-popover__text">Tell Invest AI what you want</span>
+                <span class="pd-lead-voice-popover__text">Tell Wizi AI what you want</span>
               </div>
 
               <span class="pd-lead-voice-popover__bars" aria-hidden="true">
@@ -194,7 +194,7 @@
       const data = new FormData(form);
       const payload = Object.fromEntries(data.entries());
 
-      console.log('Alex general lead:', payload);
+      console.log('Wizi general lead:', payload);
 
       const submit = form.querySelector('.pd-lead-submit');
 

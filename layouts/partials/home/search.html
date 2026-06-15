@@ -75,7 +75,7 @@
         >
           <div class="home-search__ai-badge" aria-hidden="true">
             <span class="home-search__ai-badge-dot"></span>
-            <span>Invest AI</span>
+            <span>Wizi AI</span>
           </div>
 
           <input
@@ -109,7 +109,7 @@
 
               <div class="home-search__voice-copy">
                 <span class="home-search__voice-status">Listening…</span>
-                <span class="home-search__voice-text">Tell Invest AI what you want</span>
+                <span class="home-search__voice-text">Tell Wizi AI what you want</span>
               </div>
 
               <span class="home-search__voice-bars" aria-hidden="true">
@@ -248,7 +248,7 @@
     recognition.continuous = false;
 
     recognition.onstart = () => {
-      setVoiceState(true, 'Listening…', 'Tell Invest AI what you want');
+      setVoiceState(true, 'Listening…', 'Tell Wizi AI what you want');
     };
 
     recognition.onresult = event => {
@@ -319,7 +319,7 @@
     try {
       recognition.start();
     } catch (e) {
-      setVoiceState(true, 'Listening…', 'Tell Invest AI what you want');
+      setVoiceState(true, 'Listening…', 'Tell Wizi AI what you want');
 
       voiceFallbackTimer = window.setTimeout(() => {
         setVoiceState(false);

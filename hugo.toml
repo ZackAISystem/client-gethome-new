@@ -1,5 +1,5 @@
-baseURL = "https://client-alex-new.pages.dev/"
-title = "Alexey Andrienko AI System"
+baseURL = "https://client-wizi.pages.dev/"
+title = "Wizi Properties AI System"
 languageCode = "en"
 defaultContentLanguage = "en"
 defaultContentLanguageInSubdir = true
@@ -39,10 +39,10 @@ enableRobotsTXT = true
     contentDir = "content"
 
 [params]
-  brand = "Alexey Andrienko"
-  system_name = "Alexey Andrienko AI System"
-  assistant_name = "Invest AI"
-  role = "Senior Investment Advisor"
+  brand = "Wizi Properties"
+  system_name = "Wizi Properties AI System"
+  assistant_name = "Wizi AI"
+  role = "UAE Real Estate Advisory"
   market = "UAE real estate investment"
   location = "Dubai, UAE"
 

@@ -1,19 +1,19 @@
 {{ $site := site.Data.site }}
 
-{{ $footerTitle := $site.footer.title | default "UAE property investments, guided by real advisory" }}
+{{ $footerTitle := $site.footer.title | default "UAE property investments, guided by Wizi Properties" }}
 {{ $footerSubtitle := $site.footer.subtitle | default "AI-powered property guidance for Dubai and UAE real estate: selected projects, investment scenarios and private shortlists matched to your goals." }}
-{{ $footerChips := $site.footer.chips | default (slice "UAE off-plan" "Investment advisory" "Alex AI search") }}
+{{ $footerChips := $site.footer.chips | default (slice "UAE off-plan" "Investment advisory" "Wizi AI search") }}
 
-{{ $phoneLabel := $site.contacts.phone.label | default "+971 58 858 9528" }}
-{{ $phoneHref := $site.contacts.phone.href | default "tel:+971588589528" }}
+{{ $phoneLabel := $site.contacts.phone.label | default "+971 58 580 6176" }}
+{{ $phoneHref := $site.contacts.phone.href | default "tel:+971585806176" }}
 
-{{ $emailLabelRaw := $site.contacts.email.label | default "andrienko.dxb@gmail.com" }}
+{{ $emailLabelRaw := $site.contacts.email.label | default "info@wiziproperty.ae" }}
 {{ $emailLabel := $emailLabelRaw | replaceRE "^\\[(.*)\\]\\(.*\\)$" "$1" }}
-{{ $emailHref := $site.contacts.email.href | default "mailto:andrienko.dxb@gmail.com" }}
+{{ $emailHref := $site.contacts.email.href | default "mailto:info@wiziproperty.ae" }}
 
-{{ $whatsappHref := $site.contacts.whatsapp.href | default "https://wa.me/971588589528" }}
+{{ $whatsappHref := $site.contacts.whatsapp.href | default "https://wa.me/971585806176" }}
 {{ $addressText := $site.address.text | default "Dubai, United Arab Emirates" }}
-{{ $copyright := $site.footer.copyright | default "© Alexey Andrienko — All rights reserved" }}
+{{ $copyright := $site.footer.copyright | default "© Wizi Properties — All rights reserved" }}
 
 <footer class="site-footer" id="contact">
   <div class="site-footer__glow site-footer__glow--left" aria-hidden="true"></div>
@@ -25,7 +25,7 @@
     <div class="site-footer__left">
       <div class="site-footer__statement">
         <p class="site-footer__eyebrow">
-          Alexey Andrienko · Real estate intelligence
+          Wizi Properties · Real estate intelligence
         </p>
 
         <h2>{{ $footerTitle }}</h2>
@@ -66,7 +66,7 @@
           href="{{ $whatsappHref | safeURL }}"
           target="_blank"
           rel="noopener"
-          aria-label="Message Alexey on WhatsApp"
+          aria-label="Message Wizi Properties on WhatsApp"
         >
           WhatsApp
         </a>

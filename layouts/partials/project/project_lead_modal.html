@@ -40,7 +40,7 @@
 {{ $voiceIcon := site.Data.site.home.hero.search.voice_icon | default "/img/icons/mic.svg" }}
 
 {{ $preparedText := printf "Hello, I’m interested in %s. Please contact me with details." $name }}
-{{ $placeholderText := printf "Ask Invest AI about %s, payment plan, units, price or similar projects..." $name }}
+{{ $placeholderText := printf "Ask Wizi AI about %s, payment plan, units, price or similar projects..." $name }}
 
 <div class="pd-lead-modal" id="projectLeadModal" aria-hidden="true">
   <div class="pd-lead-modal__backdrop" data-lead-close></div>
@@ -91,7 +91,7 @@
         <div class="pd-lead-ai-row">
           <div class="pd-lead-ai-row__badge">
             <i></i>
-            Invest AI
+            Wizi AI
           </div>
 
           <textarea
@@ -114,7 +114,7 @@
 
               <div class="pd-lead-voice-popover__copy">
                 <span class="pd-lead-voice-popover__status">Listening…</span>
-                <span class="pd-lead-voice-popover__text">Tell Invest AI what you want</span>
+                <span class="pd-lead-voice-popover__text">Tell Wizi AI what you want</span>
               </div>
 
               <span class="pd-lead-voice-popover__bars" aria-hidden="true">
@@ -228,7 +228,7 @@
       const data = new FormData(form);
       const payload = Object.fromEntries(data.entries());
 
-      console.log('Alex project lead:', payload);
+      console.log('Wizi project lead:', payload);
 
       const submit = form.querySelector('.pd-lead-submit');
 
